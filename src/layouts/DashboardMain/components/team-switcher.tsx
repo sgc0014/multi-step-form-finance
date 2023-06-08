@@ -1,3 +1,4 @@
+/* eslint-disable @typescript-eslint/restrict-template-expressions */
 /* eslint-disable @typescript-eslint/no-empty-interface */
 import * as React from "react";
 import { Check, ChevronsUpDown, PlusCircle } from "lucide-react";
