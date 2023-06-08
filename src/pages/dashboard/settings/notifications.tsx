@@ -1,9 +1,12 @@
-import { type NextPage } from "next";
+import type { ReactElement } from "react";
 
-import Layout from "@/layouts/DashboardMain/SettingsLayout";
+import Layout from "@/layouts/DashboardMain/main-layout";
+import NestedLayout from "@/layouts/DashboardMain/setting-layout";
 import NotificationsView from "@/views/Manage/Settings/notifications";
 
-const SettingsPage: NextPage = () => {
+import type { NextPageWithLayout } from "@/pages/_app";
+
+const SettingsPage: NextPageWithLayout = () => {
   return (
     <Layout>
       <NotificationsView />
@@ -12,3 +15,11 @@ const SettingsPage: NextPage = () => {
 };
 
 export default SettingsPage;
+
+SettingsPage.getLayout = function getLayout(page: ReactElement) {
+  return (
+    <Layout>
+      <NestedLayout>{page}</NestedLayout>
+    </Layout>
+  );
+};
