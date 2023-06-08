@@ -7,11 +7,7 @@ import AccountView from "@/views/Manage/Settings/account";
 import type { NextPageWithLayout } from "@/pages/_app";
 
 const SettingsPage: NextPageWithLayout = () => {
-  return (
-    <Layout>
-      <AccountView />
-    </Layout>
-  );
+  return <AccountView />;
 };
 
 export default SettingsPage;

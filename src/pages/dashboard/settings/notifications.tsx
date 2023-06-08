@@ -7,11 +7,7 @@ import NotificationsView from "@/views/Manage/Settings/notifications";
 import type { NextPageWithLayout } from "@/pages/_app";
 
 const SettingsPage: NextPageWithLayout = () => {
-  return (
-    <Layout>
-      <NotificationsView />
-    </Layout>
-  );
+  return <NotificationsView />;
 };
 
 export default SettingsPage;

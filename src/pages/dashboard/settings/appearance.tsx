@@ -7,11 +7,7 @@ import AppearanceView from "@/views/Manage/Settings/appearance";
 import type { NextPageWithLayout } from "@/pages/_app";
 
 const SettingsPage: NextPageWithLayout = () => {
-  return (
-    <Layout>
-      <AppearanceView />
-    </Layout>
-  );
+  return <AppearanceView />;
 };
 
 export default SettingsPage;
