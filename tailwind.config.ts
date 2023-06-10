@@ -38,8 +38,25 @@ export default {
           DEFAULT: "#F58220",
           foreground: "hsl(var(--accent-foreground))",
         },
+        styledRed: {
+          DEFAULT: "#A43427FC",
+          foreground: "hsl(var(--accent-foreground))",
+        },
+        darkFont: {
+          DEFAULT: "#242424",
+          foreground: "hsl(var(--accent-foreground))",
+        },
         grey: {
           DEFAULT: "#606060",
+          foreground: "hsl(var(--accent-foreground))",
+        },
+
+        altGrey1: {
+          DEFAULT: "#cccccc",
+          foreground: "hsl(var(--accent-foreground))",
+        },
+        altGrey: {
+          DEFAULT: "#eee",
           foreground: "hsl(var(--accent-foreground))",
         },
         popover: {

@@ -1,6 +1,9 @@
 import About from "./About";
 import Hero from "./Hero";
+import Products from "./Products";
+import Projects from "./Projects";
 import Services from "./Services";
+import Testimonials from "./Testimonials";
 
 function index() {
   return (
@@ -8,6 +11,9 @@ function index() {
       <Hero />
       <About />
       <Services />
+      <Products />
+      <Projects />
+      <Testimonials />
     </div>
   );
 }

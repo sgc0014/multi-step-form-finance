@@ -7,6 +7,8 @@ import { SessionProvider } from "next-auth/react";
 import { type AppType } from "next/app";
 import type { AppProps } from "next/app";
 import { api } from "@/utils/api";
+import "slick-carousel/slick/slick.css";
+import "slick-carousel/slick/slick-theme.css";
 
 import "@/styles/globals.css";
 

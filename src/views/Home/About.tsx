@@ -5,7 +5,7 @@ import React from "react";
 function About() {
   return (
     <div className="my-12">
-      <div className="flex h-[500px] w-full px-28 align-middle">
+      <div className="flex h-[500px] w-full  align-middle container xs ">
         <img
           className="w-1/3 object-cover"
           src={"/assets/images/landing/hero.png"}
