@@ -35,7 +35,11 @@ export default {
           foreground: "hsl(var(--muted-foreground))",
         },
         accent: {
-          DEFAULT: "hsl(var(--accent))",
+          DEFAULT: "#F58220",
+          foreground: "hsl(var(--accent-foreground))",
+        },
+        grey: {
+          DEFAULT: "#606060",
           foreground: "hsl(var(--accent-foreground))",
         },
         popover: {
