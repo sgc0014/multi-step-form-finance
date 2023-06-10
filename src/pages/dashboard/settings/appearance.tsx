@@ -1,14 +1,21 @@
-import { type NextPage } from "next";
+import type { ReactElement } from "react";
 
-import Layout from "@/layouts/DashboardMain/SettingsLayout";
+import Layout from "@/layouts/DashboardMain/main-layout";
+import NestedLayout from "@/layouts/DashboardMain/setting-layout";
 import AppearanceView from "@/views/Manage/Settings/appearance";
 
-const SettingsPage: NextPage = () => {
-  return (
-    <Layout>
-      <AppearanceView />
-    </Layout>
-  );
+import type { NextPageWithLayout } from "@/pages/_app";
+
+const SettingsPage: NextPageWithLayout = () => {
+  return <AppearanceView />;
 };
 
 export default SettingsPage;
+
+SettingsPage.getLayout = function getLayout(page: ReactElement) {
+  return (
+    <Layout>
+      <NestedLayout>{page}</NestedLayout>
+    </Layout>
+  );
+};

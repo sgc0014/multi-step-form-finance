@@ -1,14 +1,16 @@
-import { type NextPage } from "next";
+import type { ReactElement } from "react";
 
-import Layout from "@/layouts/DashboardMain/MainLayout";
+import Layout from "@/layouts/DashboardMain/main-layout";
 import DashboardView from "@/views/Manage/Dashboard";
 
-const DashboardPage: NextPage = () => {
-  return (
-    <Layout>
-      <DashboardView />
-    </Layout>
-  );
+import type { NextPageWithLayout } from "@/pages/_app";
+
+const DashboardPage: NextPageWithLayout = () => {
+  return <DashboardView />;
 };
 
 export default DashboardPage;
+
+DashboardPage.getLayout = function getLayout(page: ReactElement) {
+  return <Layout>{page}</Layout>;
+};
