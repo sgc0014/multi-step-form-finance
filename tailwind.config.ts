@@ -14,7 +14,7 @@ export default {
     extend: {
       fontFamily: {
         sans: ["'Epilogue'"],
-        Roboto:["'Roboto"]
+        Roboto: ["'Roboto"],
       },
 
       colors: {
@@ -53,6 +53,10 @@ export default {
         },
         grey: {
           DEFAULT: "#7A7A7A",
+          foreground: "hsl(var(--accent-foreground))",
+        },
+        orange: {
+          DEFAULT: "#F67D00",
           foreground: "hsl(var(--accent-foreground))",
         },
 

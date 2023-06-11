@@ -1,0 +1,96 @@
+import { Input } from "@/components/ui/input";
+import React from "react";
+import { useForm } from "react-hook-form";
+import { yupResolver } from "@hookform/resolvers/yup";
+import { Textarea } from "@/components/ui/textarea";
+import { Button } from "@/components/ui/button";
+
+function EnquiryForm() {
+  const {
+    register,
+    handleSubmit,
+    watch,
+    formState: { errors },
+    reset,
+  } = useForm<any>({
+    defaultValues: {
+      name: undefined,
+      email: undefined,
+      phone: undefined,
+      guests: undefined,
+      message: undefined,
+    },
+  });
+
+  return (
+    <div>
+      <h3 className="text-start text-2xl font-medium text-black">
+        Write Us a Message
+      </h3>
+      <form
+        onSubmit={() => {
+          return;
+        }}
+      >
+        <div className="grid gap-4 pt-5">
+          <div className="grid gap-4">
+            <div className="grid grid-cols-1 items-center gap-1">
+              <Input
+                {...register("name")}
+                id="name"
+                defaultValue=""
+                className="col-span-2 h-14"
+                placeholder="Your Name"
+              />
+            </div>
+
+            <div className="grid grid-cols-1 items-center gap-1">
+              <Input
+                {...register("email")}
+                id="email"
+                defaultValue=""
+                className="col-span-2 h-14"
+                placeholder="Your E-mail"
+              />
+            </div>
+
+            <div className="grid grid-cols-1 items-center gap-1">
+              <div>
+                <Input
+                  {...register("phone")}
+                  id="phone"
+                  placeholder="Subject"
+                  defaultValue=""
+                  type="string"
+                  className="col-span-2  h-14"
+                />
+              </div>
+            </div>
+
+            <div className="grid grid-cols-1 items-center gap-1 pt-4">
+              <Textarea
+                {...register("message")}
+                id="message"
+                placeholder="Write a Message"
+                defaultValue=""
+                className="col-span-2 h-28 resize-none"
+                rows={5}
+              />
+            </div>
+          </div>
+        </div>
+        <div className="flex justify-start">
+          <Button
+            className="mt-6 h-11 w-36"
+            variant={"accentDefault"}
+            size={"default"}
+          >
+            Send Message
+          </Button>
+        </div>
+      </form>
+    </div>
+  );
+}
+
+export default EnquiryForm;
