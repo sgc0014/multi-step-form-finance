@@ -11,7 +11,7 @@ function DetailedAbout() {
         <StyledHeader main title="About SAAN NEPAL and Facilities" />
         <div className="">
           <Row
-            title={"About SAAN NEPAL"}
+            title={"Code Of Conduct"}
             content="Lorem ipsum dolor sit amet, consectetur adipiscing elit. Utelit
               tellus, luctus nec ullamcorper mattis. Lorem ipsum dolor sit amet,
               consectetur adipiscing elit. Utelit tellus, luctus nec ullamcorper
@@ -24,7 +24,7 @@ function DetailedAbout() {
           />
           <Row
             reverse
-            title={"About SAAN NEPAL"}
+            title={"Anti-human Trafficking Policy"}
             content="Lorem ipsum dolor sit amet, consectetur adipiscing elit. Utelit
               tellus, luctus nec ullamcorper mattis. Lorem ipsum dolor sit amet,
               consectetur adipiscing elit. Utelit tellus, luctus nec ullamcorper

@@ -14,6 +14,7 @@ export default {
     extend: {
       fontFamily: {
         sans: ["'Epilogue'"],
+        Roboto:["'Roboto"]
       },
 
       colors: {

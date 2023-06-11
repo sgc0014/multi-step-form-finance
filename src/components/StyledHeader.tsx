@@ -1,11 +1,11 @@
-import React from "react";
+import React, { ReactNode } from "react";
 
 function StyledHeader({
   title,
   doubleLine = false,
   main = false,
 }: {
-  title: string;
+  title: string | ReactNode;
   doubleLine?: boolean;
   main?: boolean;
 }) {
@@ -14,7 +14,7 @@ function StyledHeader({
       {title ?? ""}
     </h5>
   ) : (
-    <h5 className="mb-7  text-4xl font-medium  uppercase text-black">
+    <h5 className="mb-7 text-left  text-4xl font-medium  uppercase text-black">
       {title ?? ""}
     </h5>
   );

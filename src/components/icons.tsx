@@ -24,6 +24,7 @@ import {
   Twitter,
   User,
   X,
+  MoveRight,
   type Icon as LucideIcon,
 } from "lucide-react";
 
@@ -43,6 +44,7 @@ export const Icons = {
       <circle cx="12" cy="12" r="10"></circle>
     </svg>
   ),
+  moveRight: MoveRight,
   close: X,
   spinner: Loader2,
   chevronLeft: ChevronLeft,
