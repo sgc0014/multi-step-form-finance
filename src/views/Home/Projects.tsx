@@ -29,14 +29,14 @@ function Projects() {
     <div className="container my-12 w-full  bg-[#F8F4F3] pb-12 pt-28 text-center">
       <div className="flex flex-col items-center gap-2">
         <StyledHeader title={"Best Works"} doubleLine />
-        <StyledHeader plain title={"Project"} />
+        <StyledHeader  title={"Project"} />
       </div>
       <div className="grid grid-cols-3 gap-7">
         {list &&
           list.map((el, i) => (
             <Card
               key={i}
-              className={`mt-7 h-[350px]  bg-[url('/assets/images/products/product.png')] text-left `}
+              className={`mt-7 h-[350px] bg-[url('/assets/images/products/product.png')]  bg-cover text-left `}
             >
               <div className="justify-left flex h-full  w-full items-end backdrop-brightness-50">
                 <div className="pb-8 pl-7">

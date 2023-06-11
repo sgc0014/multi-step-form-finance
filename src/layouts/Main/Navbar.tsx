@@ -36,20 +36,16 @@ export default function Navbar() {
       isIncluded: true,
     },
     {
-      name: "Services",
+      name: "Our Strength ",
       href: "/services",
       isIncluded: true,
     },
     {
-      name: "Rooms",
+      name: "Career",
       href: "/rooms",
       isIncluded: true,
     },
-    {
-      name: "Gallery",
-      href: "/gallery",
-      isIncluded: true,
-    },
+
     {
       name: "Contact Us",
       href: "/contact",
@@ -59,19 +55,16 @@ export default function Navbar() {
 
   return (
     <header className={`fixed z-10 w-full ${!top && `shadow-lg`}`}>
-      <nav className="border-gray-200 bg-white px-4 py-2.5 lg:px-6">
+      <nav className=" bg-transparent px-4 py-2.5 lg:px-6">
         <div className="mx-auto flex max-w-screen-xl flex-wrap items-center justify-between md:container">
           <Link href="/" className="flex items-center">
             <img
               src="/assets/images/logo.svg"
-              className="h-19 mr-3 md:h-9 "
+              className="h-19 mr-3 md:h-16"
               alt="DMR Logo"
             />
-            <span className="text-md hidden self-center whitespace-nowrap font-['Courgette'] font-medium text-black   md:block md:text-2xl">
-              Dhulikhel Mountain Resort
-            </span>
           </Link>
-          <div className="flex items-center lg:order-2">
+          <div className="flex items-center lg:order-2 lg:hidden">
             {/* <Link
               href="/auth/signin"
               className="mr-2 rounded-lg px-5 py-2.5 text-sm font-medium text-gray-800 hover:bg-gray-50 focus:outline-none focus:ring-4 focus:ring-gray-300"
@@ -143,7 +136,7 @@ export default function Navbar() {
                   <li key={route.name}>
                     <Link
                       href={route.href}
-                      className={`text-sm text-black
+                      className={`text-sm font-medium text-black
                         ${
                           active
                             ? "decoration-accentPrimary  block rounded py-2 pl-3  pr-4  underline underline-offset-8 ease-in lg:bg-transparent lg:p-0"

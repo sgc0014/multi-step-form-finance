@@ -1,4 +1,5 @@
 import About from "./About";
+import DetailedAbout from "./DetailedAbout";
 import Hero from "./Hero";
 import Products from "./Products";
 import Projects from "./Projects";
@@ -10,6 +11,7 @@ function index() {
     <div>
       <Hero />
       <About />
+      <DetailedAbout />
       <Services />
       <Products />
       <Projects />

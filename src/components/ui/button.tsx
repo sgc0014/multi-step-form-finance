@@ -19,9 +19,13 @@ const buttonVariants = cva(
         ghost: "hover:bg-accent hover:text-accent-foreground",
         link: "underline-offset-4 hover:underline text-primary",
         accent: "border border-accent  text-accent ",
+        accentDefault: "bg-accent text-primary-foreground hover:bg-accent/90",
+        plain:
+          "bg-transparent border-b-2 text-black px-0 py-0 m-0 border-b-[#F67D00]",
       },
+
       size: {
-        default: "h-10 py-2 px-4",
+        default: "h-11   rounded-none px-5 py-8",
         sm: "h-9 px-3 rounded-md",
         lg: "h-12 px-8 text-2xl font-normal  rounded-md ",
       },

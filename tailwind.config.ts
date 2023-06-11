@@ -12,6 +12,10 @@ export default {
       },
     },
     extend: {
+      fontFamily: {
+        sans: ["'Epilogue'"],
+      },
+
       colors: {
         border: "hsl(var(--border))",
         input: "hsl(var(--input))",
@@ -35,7 +39,7 @@ export default {
           foreground: "hsl(var(--muted-foreground))",
         },
         accent: {
-          DEFAULT: "#F58220",
+          DEFAULT: "#0C4DA2",
           foreground: "hsl(var(--accent-foreground))",
         },
         styledRed: {
@@ -47,7 +51,7 @@ export default {
           foreground: "hsl(var(--accent-foreground))",
         },
         grey: {
-          DEFAULT: "#606060",
+          DEFAULT: "#7A7A7A",
           foreground: "hsl(var(--accent-foreground))",
         },
 

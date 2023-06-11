@@ -34,7 +34,7 @@ function Products() {
     <div className="container my-12 w-full  bg-[#F8F4F3] pb-12 pt-28 text-center">
       <div className="flex flex-col items-center gap-2">
         <StyledHeader title={"Best Product"} doubleLine />
-        <StyledHeader plain title={"Products"} />
+        <StyledHeader  title={"Products"} />
       </div>
       <div className="grid grid-cols-4 gap-7">
         {list &&

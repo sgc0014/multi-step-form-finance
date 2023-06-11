@@ -1,0 +1,47 @@
+import Row from "@/components/Row";
+import StyledHeader from "@/components/StyledHeader";
+import { Button } from "@/components/ui/button";
+import React from "react";
+
+function DetailedAbout() {
+  return (
+    <div className="my-32">
+      <div className="xs container mx-auto text-center">
+        <StyledHeader title="About us" />
+        <StyledHeader main title="About SAAN NEPAL and Facilities" />
+        <div className="">
+          <Row
+            title={"About SAAN NEPAL"}
+            content="Lorem ipsum dolor sit amet, consectetur adipiscing elit. Utelit
+              tellus, luctus nec ullamcorper mattis. Lorem ipsum dolor sit amet,
+              consectetur adipiscing elit. Utelit tellus, luctus nec ullamcorper
+              mattis.Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+              Utelit tellus, luctus nec ullamcorper mattis.Lorem ipsum dolor sit
+              amet, consectetur adipiscing elit. Utelit tellus, luctus nec
+              ullamcorper mattis.Lorem ipsum dolor sit amet, consectetur
+              adipiscing elit. Utelit tellus, luctus nec ullamcorper mattis."
+            imgUrl={"/assets/images/landing/code.png"}
+          />
+          <Row
+            reverse
+            title={"About SAAN NEPAL"}
+            content="Lorem ipsum dolor sit amet, consectetur adipiscing elit. Utelit
+              tellus, luctus nec ullamcorper mattis. Lorem ipsum dolor sit amet,
+              consectetur adipiscing elit. Utelit tellus, luctus nec ullamcorper
+              mattis.Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+              Utelit tellus, luctus nec ullamcorper mattis.Lorem ipsum dolor sit
+              amet, consectetur adipiscing elit. Utelit tellus, luctus nec
+              ullamcorper mattis.Lorem ipsum dolor sit amet, consectetur
+              adipiscing elit. Utelit tellus, luctus nec ullamcorper mattis."
+            imgUrl={"/assets/images/landing/code.png"}
+          />
+        </div>
+        <Button className="mt-16 px-0 py-0" variant={"plain"}>
+          Go To About Us
+        </Button>
+      </div>
+    </div>
+  );
+}
+
+export default DetailedAbout;

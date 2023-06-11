@@ -22,7 +22,7 @@ function Services() {
     <div className="container my-12 w-full text-center">
       <div className="flex flex-col items-center gap-2">
         <StyledHeader title={"Best Services"} doubleLine />
-        <StyledHeader plain title={"Services"} />
+        <StyledHeader  title={"Services"} />
       </div>
       <div className="grid grid-cols-3">
         {list &&

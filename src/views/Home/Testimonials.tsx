@@ -16,7 +16,7 @@ function Testimonials() {
     <div className="container  w-full  bg-[#F8F4F3] pb-12 pt-28 text-center">
       <div className="flex flex-col items-center gap-2">
         <StyledHeader title={"Testimonials"} doubleLine />
-        <StyledHeader plain title={"What People Says?"} />
+        <StyledHeader  title={"What People Says?"} />
       </div>
       <div className="mt-12">
         <Slider {...settings}>
