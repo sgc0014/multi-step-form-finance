@@ -8,7 +8,11 @@ function DetailedAbout() {
     <div className="my-32">
       <div className="xs container mx-auto text-center">
         <StyledHeader title="About us" />
-        <StyledHeader main title="About SAAN NEPAL and Facilities" />
+        <StyledHeader
+          className="text-center"
+          main
+          title="About SAAN NEPAL and Facilities"
+        />
         <div className="">
           <Row
             title={"Code Of Conduct"}

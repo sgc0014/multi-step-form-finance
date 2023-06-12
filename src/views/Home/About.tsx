@@ -8,7 +8,7 @@ function About() {
       <div className="xs container flex  h-[500px] w-full gap-16  align-middle">
         <div className="pt-12  w-full items-center ">
           <div>
-            <h1 className="text-4xl font-medium text-black mb-6">
+            <h1 className="text-4xl  font-medium text-black mb-6">
               About SAAN NEPAL
             </h1>
             <p className=" mb-4 mt-4 text-sm font-normal text-grey">
