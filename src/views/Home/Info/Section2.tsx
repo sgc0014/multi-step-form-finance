@@ -9,7 +9,7 @@ const Section2 = ({ images }: any) => {
   return (
     <div className="flex w-full flex-col  md:w-1/2 ">
       <img
-        className="  h-[197px] w-[86%]  object-cover shadow"
+        className="  h-[197px] md:w-[86%]  object-cover shadow"
         src={images[0]}
       />
 

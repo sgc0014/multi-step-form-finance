@@ -9,7 +9,7 @@ import { Icons } from "@/components/icons";
 
 const Section3 = () => {
   return (
-    <div className="mt-72 flex w-full flex-col pt-4">
+    <div className="md:mt-72 flex w-full flex-col md:pt-4">
       <Card className="h-80">
         <CardHeader className="items-center justify-center text-center">
           <img

@@ -22,11 +22,10 @@ const buttonVariants = cva(
         accentDefault: "bg-accent text-primary-foreground hover:bg-accent/90",
         plain:
           "bg-transparent border-b-2 text-black px-0 py-0 m-0 border-b-[#F67D00]",
-          
       },
 
       size: {
-        default: "h-11   rounded-none px-5 py-8",
+        default: " h-7 md:h-11   rounded-none px-5 py-8",
         sm: "h-9 px-3 rounded-md",
         lg: "h-12 px-8 text-2xl font-normal  rounded-md ",
       },

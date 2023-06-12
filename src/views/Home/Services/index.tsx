@@ -23,7 +23,7 @@ function Services() {
   ];
   return (
     <div className="container my-14 w-full text-center">
-      <div className="flex flex-col items-end gap-2">
+      <div className="flex flex-col items-start gap-2 md:items-end">
         <StyledHeader title="Our Strength" />
         <StyledHeader
           main
@@ -35,7 +35,7 @@ function Services() {
           }
         />
       </div>
-      <div className="flex gap-6">
+      <div className="flex flex-col gap-6 md:flex-row">
         <Section1 />
         <Section2 />
         <Section3 />

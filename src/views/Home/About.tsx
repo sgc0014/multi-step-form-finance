@@ -4,11 +4,11 @@ import React from "react";
 
 function About() {
   return (
-    <div className="my-12">
-      <div className="xs container flex  h-[500px] w-full gap-16  align-middle">
-        <div className="pt-12  w-full items-center ">
+    <div className="my-12 pt-1">
+      <div className="xs container flex  w-full flex-col-reverse  gap-16 align-middle md:h-[500px]  md:flex-row">
+        <div className="w-full  items-center pt-12 ">
           <div>
-            <h1 className="text-4xl  font-medium text-black mb-6">
+            <h1 className="mb-6  text-4xl font-medium text-black">
               About SAAN NEPAL
             </h1>
             <p className=" mb-4 mt-4 text-sm font-normal text-grey">
@@ -40,7 +40,7 @@ function About() {
           </div>
         </div>
         <img
-          className="w-1/3 object-cover"
+          className="w-full object-cover md:w-1/3"
           src={"/assets/images/landing/about.svg"}
           alt={"hero"}
         />

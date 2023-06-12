@@ -20,8 +20,8 @@ const Footer = () => {
   return (
     <footer className="bg-[#fff] pb-10 pt-10">
       <div className="container mx-auto max-w-screen-xl ">
-        <div className="flex  items-start justify-center gap-8 sm:flex-row sm:gap-14">
-          <div className="mb-2 flex h-full w-1/3 flex-col items-start justify-between sm:mb-6 md:mb-0">
+        <div className="flex flex-col items-start justify-center gap-8 sm:flex-row sm:gap-14">
+          <div className="mb-2 flex h-full flex-col items-start justify-between sm:mb-6 sm:w-1/3 md:mb-0">
             <Link href="/">
               <Image
                 src="/assets/images/logo.svg"
@@ -57,7 +57,7 @@ const Footer = () => {
               </ul>
             </div>
             <div>
-              <h2 className=" text-xl font-semibold text-black ">
+              <h2 className="mt-5 text-xl font-semibold text-black sm:mt-0 ">
                 Useful Links:
               </h2>
               <div className="mb-3 mt-4 h-1 w-16 bg-white" />
@@ -76,14 +76,14 @@ const Footer = () => {
         <hr className="my-6 border-white sm:mx-auto lg:my-8" />
         <div className="justify-between px-2 sm:flex sm:items-center">
           <div className="">
-            <div className="flex items-center gap-3">
+            <div className="mb-5 flex items-center gap-3 md:mb-0">
               <p className="text-sm text-black"> Follow Us: </p>
               <img src={"/assets/images/landing/fb.svg"} />
               <img src={"/assets/images/landing/twitter.svg"} />
               <img src={"/assets/images/landing/insta.svg"} />
             </div>
           </div>
-          <span className="text-right text-sm text-black sm:text-center">
+          <span className="mt-5 text-right  text-sm text-black sm:text-center">
             @ Copyright 2023{" "}
             <a href="#" className="hover:underline">
               saannepal.com

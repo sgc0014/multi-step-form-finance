@@ -25,9 +25,9 @@ function Info() {
     },
   ];
   return (
-    <div className="my-12">
-      <div className="xs container flex  h-[500px] w-full gap-16  align-middle">
-        <div className="flex w-full gap-5 ">
+    <div className="my:6 md:my-12">
+      <div className="xs container flex w-full flex-col  gap-16 align-middle lg:h-[500px]  md:flex-row">
+        <div className="hidden w-full gap-5 md:flex ">
           <Section1 images={["/assets/images/landing/img1.png"]} />
           <Section2
             images={[
@@ -48,7 +48,7 @@ function Info() {
               et. Donec at diam at nisl consectetur.
             </p>
 
-            <div className="mt-16 flex items-center gap-10">
+            <div className="mt-16 flex flex-wrap items-center justify-center gap-10 md:justify-normal">
               {data &&
                 data.map((el, i) => (
                   <InfoBox

@@ -13,11 +13,11 @@ function Testimonials() {
   };
   return (
     <div className="my-32">
-      <div className="xs container flex  h-[500px] w-full justify-between  gap-16 align-middle">
-        <div className="w-1/2  items-center pt-12 ">
+      <div className="xs container flex  w-full justify-between gap-16  align-middle lg:h-[500px]">
+        <div className="w-full items-center  pt-12 md:w-1/2 ">
           <div>
-            <h1 className="mb-6 text-4xl text-accent">Testimonials</h1>
-            <h2 className="mb-6 text-6xl font-medium text-black">
+            <h1 className="mb-6  text-accent md:text-4xl">Testimonials</h1>
+            <h2 className="mb-6 text-2xl font-medium text-black md:text-6xl">
               They Are Awesome!
             </h2>
             <Slider {...settings}>
@@ -36,10 +36,10 @@ function Testimonials() {
 
                 <div className="flex items-center gap-4">
                   <div className="h-[8px] w-[31px] bg-orange" />
-                  <p className="text-3xl font-medium text-accent">
+                  <p className="text-xl font-medium text-accent md:text-3xl">
                     Jone Stones{" "}
                   </p>
-                  <p className="ml-4 text-base font-medium text-accent">
+                  <p className="test-xs ml-4 font-medium text-accent md:text-base">
                     Chairman, ABC company
                   </p>
                 </div>
@@ -71,7 +71,7 @@ function Testimonials() {
           </div>
         </div>
         <img
-          className="w-1/3 object-cover"
+          className="hidden w-1/3 object-cover md:block"
           src={"/assets/images/landing/testimonial.png"}
           alt={"hero"}
         />

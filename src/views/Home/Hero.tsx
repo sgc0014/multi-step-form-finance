@@ -10,11 +10,11 @@ function Hero() {
           <div className="flex  w-1/2 items-center ">
             <div>
               <StyledHeader title="Welcome to saannepal" />
-              <h1 className=" text-6xl font-medium text-black">
+              <h1 className=" text-2xl font-medium text-black md:text-6xl">
                 Trust Us! We
                 <br /> Will Build Your Success{" "}
               </h1>
-              <p className=" mb-4 mt-4 font-normal">
+              <p className=" mb-4 mt-4 hidden font-normal md:block">
                 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut{" "}
                 <br /> elit tellus, luctus nec ullamcorper mattis.
               </p>
@@ -31,7 +31,7 @@ function Hero() {
           </div>
           <div className="relative w-1/2 object-cover">
             <img
-              className="h-[calc(100vh -  120px)] absolute bottom-0 object-cover"
+              className="absolute bottom-0 h-[calc(100vh-120px)] object-cover"
               src={"/assets/images/landing/hero.png"}
               alt={"hero"}
             />

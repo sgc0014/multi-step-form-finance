@@ -23,8 +23,8 @@ function EnquiryForm() {
   });
 
   return (
-    <div>
-      <h3 className="text-start text-2xl font-medium text-black">
+    <div className="mt-8 md:mt-0">
+      <h3 className="text-start font-medium text-black md:text-2xl">
         Write Us a Message
       </h3>
       <form
@@ -33,7 +33,7 @@ function EnquiryForm() {
         }}
       >
         <div className="grid gap-4 pt-5">
-          <div className="grid gap-4">
+          <div className="grid gap-3 md:gap-4">
             <div className="grid grid-cols-1 items-center gap-1">
               <Input
                 {...register("name")}
@@ -67,7 +67,7 @@ function EnquiryForm() {
               </div>
             </div>
 
-            <div className="grid grid-cols-1 items-center gap-1 pt-4">
+            <div className="grid grid-cols-1 items-center gap-1 pt-2 md:pt-4">
               <Textarea
                 {...register("message")}
                 id="message"

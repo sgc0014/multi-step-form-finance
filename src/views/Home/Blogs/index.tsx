@@ -13,12 +13,12 @@ function Blogs() {
             <StyledHeader className="text-left" title="About us" />
             <StyledHeader main title="About SAAN NEPAL and Facilities" />
           </div>
-          <Button className="mt-16 px-0 py-0" variant={"plain"}>
+          <Button className="mt-16 hidden px-0 py-0 md:block" variant={"plain"}>
             Go To news
           </Button>
         </div>
 
-        <div className="grid grid-cols-3 gap-9 mt-16">
+        <div className="mt-16 grid grid-cols-1 gap-9 sm:grid-cols-2 lg:grid-cols-3">
           <Card>
             <CardHeader>
               <p className="pb-3 text-left text-sm text-orange">
@@ -34,7 +34,7 @@ function Blogs() {
                 sit amet,
               </p>
               <a href="#">
-                <p className="pt-3 flex items-center justify-start text-left text-sm font-medium text-accent">
+                <p className="flex items-center justify-start pt-3 text-left text-sm font-medium text-accent">
                   Read more &#8594;
                 </p>
               </a>
@@ -55,7 +55,7 @@ function Blogs() {
                 sit amet,
               </p>
               <a href="#">
-                <p className="pt-3 flex items-center justify-start text-left text-sm font-medium text-accent">
+                <p className="flex items-center justify-start pt-3 text-left text-sm font-medium text-accent">
                   Read more &#8594;
                 </p>
               </a>
@@ -76,7 +76,7 @@ function Blogs() {
                 sit amet,
               </p>
               <a href="#">
-                <p className="pt-3 flex items-center justify-start text-left text-sm font-medium text-accent">
+                <p className="flex items-center justify-start pt-3 text-left text-sm font-medium text-accent">
                   Read more &#8594;
                 </p>
               </a>

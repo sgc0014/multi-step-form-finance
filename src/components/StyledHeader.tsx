@@ -13,13 +13,13 @@ function StyledHeader({
 }) {
   return !main ? (
     <h5
-      className={`mb-7 text-base font-semibold uppercase tracking-[5px] text-accent ${className}`}
+      className={`mb-3 md:mb-7 text-base font-semibold uppercase text-accent md:text-base md:tracking-[5px] ${className}`}
     >
       {title ?? ""}
     </h5>
   ) : (
     <h5
-      className={`mb-7 text-left  text-4xl font-medium  uppercase text-black ${className}`}
+      className={` mb-3 md:mb-7 text-left text-2xl  font-medium uppercase li  text-black md:text-4xl ${className}`}
     >
       {title ?? ""}
     </h5>

@@ -13,11 +13,11 @@ function Row({
   reverse?: boolean;
 }) {
   return (
-    <div className="mt-24 flex flex-wrap justify-center gap-28 lg:flex-nowrap">
-      <div className={`${reverse ? "lg:order-last" : "order-first"} w-1/2`}>
+    <div className="mt-24 flex flex-col flex-wrap justify-center gap-10 md:flex-row md:gap-28 lg:flex-nowrap">
+      <div className={`${reverse ? "lg:order-last" : "order-first"} md:w-1/2`}>
         <img src={imgUrl} className=" w-full object-cover" />
       </div>
-      <div className="w-1/2">
+      <div className="md:w-1/2">
         <div className="w-full  items-center pt-12 text-left ">
           <div>
             <h1 className="mb-6 text-4xl font-medium text-black">
