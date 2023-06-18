@@ -25,6 +25,7 @@ function DetailedAbout() {
               ullamcorper mattis.Lorem ipsum dolor sit amet, consectetur
               adipiscing elit. Utelit tellus, luctus nec ullamcorper mattis."
             imgUrl={"/assets/images/landing/code.png"}
+            link={'/code'}
           />
           <Row
             reverse
@@ -38,11 +39,42 @@ function DetailedAbout() {
               ullamcorper mattis.Lorem ipsum dolor sit amet, consectetur
               adipiscing elit. Utelit tellus, luctus nec ullamcorper mattis."
             imgUrl={"/assets/images/landing/code.png"}
+            link={'/policy'}
+
+          />
+          <Row
+            title={"Recruitment process"}
+            content="Lorem ipsum dolor sit amet, consectetur adipiscing elit. Utelit
+              tellus, luctus nec ullamcorper mattis. Lorem ipsum dolor sit amet,
+              consectetur adipiscing elit. Utelit tellus, luctus nec ullamcorper
+              mattis.Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+              Utelit tellus, luctus nec ullamcorper mattis.Lorem ipsum dolor sit
+              amet, consectetur adipiscing elit. Utelit tellus, luctus nec
+              ullamcorper mattis.Lorem ipsum dolor sit amet, consectetur
+              adipiscing elit. Utelit tellus, luctus nec ullamcorper mattis."
+            imgUrl={"/assets/images/landing/code.png"}
+            link={'/process'}
+
+          />
+          <Row
+            reverse
+            title={"Transparency"}
+            content="Lorem ipsum dolor sit amet, consectetur adipiscing elit. Utelit
+              tellus, luctus nec ullamcorper mattis. Lorem ipsum dolor sit amet,
+              consectetur adipiscing elit. Utelit tellus, luctus nec ullamcorper
+              mattis.Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+              Utelit tellus, luctus nec ullamcorper mattis.Lorem ipsum dolor sit
+              amet, consectetur adipiscing elit. Utelit tellus, luctus nec
+              ullamcorper mattis.Lorem ipsum dolor sit amet, consectetur
+              adipiscing elit. Utelit tellus, luctus nec ullamcorper mattis."
+            imgUrl={"/assets/images/landing/code.png"}
+            link={'/transparency'}
+
           />
         </div>
-        <Button className="mt-16 px-0 py-0" variant={"plain"}>
+        {/* <Button className="mt-16 px-0 py-0" variant={"plain"}>
           Go To About Us
-        </Button>
+        </Button> */}
       </div>
     </div>
   );

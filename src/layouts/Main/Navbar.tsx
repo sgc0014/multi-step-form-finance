@@ -3,7 +3,7 @@ import React, { useEffect, useState } from "react";
 import Link from "next/link";
 import { useRouter } from "next/router";
 
-export default function Navbar() {
+export default function Navbar({home=false}) {
   const router = useRouter();
   const { pathname } = router;
 
@@ -42,7 +42,7 @@ export default function Navbar() {
     },
     {
       name: "Career",
-      href: "/rooms",
+      href: "/process",
       isIncluded: true,
     },
 
@@ -54,7 +54,7 @@ export default function Navbar() {
   ];
 
   return (
-    <header className={`fixed z-10 w-full ${!top && `shadow-lg`}`}>
+    <header className={`fixed top-0 z-10 w-full ${!top && `shadow-lg`}`}>
       <nav className=" bg-transparent px-4 py-2.5 lg:px-6">
         <div className="mx-auto flex max-w-screen-xl flex-wrap items-center justify-between md:container">
           <Link href="/" className="flex items-center">

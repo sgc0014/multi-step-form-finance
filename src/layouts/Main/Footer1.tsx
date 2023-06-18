@@ -18,7 +18,7 @@ const Footer = () => {
     "Nepal Association of Foreign Employment Agencies",
   ];
   return (
-    <footer className="bg-[#fff] pb-10 pt-10">
+    <footer className="mt-14 bg-[#fff] pb-10 pt-10">
       <div className="container mx-auto max-w-screen-xl ">
         <div className="flex flex-col items-start justify-center gap-8 sm:flex-row sm:gap-14">
           <div className="mb-2 flex h-full flex-col items-start justify-between sm:mb-6 sm:w-1/3 md:mb-0">

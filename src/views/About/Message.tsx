@@ -33,7 +33,7 @@ function Message() {
         </div>
         <img
           className="w-full object-cover md:w-1/3"
-          src={"/assets/images/landing/presi.png"}
+          src={"/assets/images/presi.png"}
           alt={"hero"}
         />
       </div>

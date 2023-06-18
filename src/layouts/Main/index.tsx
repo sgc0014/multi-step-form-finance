@@ -1,14 +1,13 @@
 import React from "react";
-import Head from "next/head";
 
 import Navbar from "./Navbar";
 import Footer from "./Footer1";
 
-const Main = ({ children }: any) => {
+const Main = ({ children, home = false }: any) => {
   return (
     <>
       <Navbar />
-      <main>{children}</main>
+      <main className={!home ? `mt-24` : ""}>{children}</main>
 
       <Footer />
     </>

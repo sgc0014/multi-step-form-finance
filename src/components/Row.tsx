@@ -1,16 +1,19 @@
 import React from "react";
 import { Button } from "@/components/ui/button";
+import Link from "next/link";
 
 function Row({
   imgUrl,
   reverse = false,
   title,
   content,
+  link = null,
 }: {
   imgUrl: string;
   title: string;
   content: string;
   reverse?: boolean;
+  link?: string | null;
 }) {
   return (
     <div className="mt-24 flex flex-col flex-wrap justify-center gap-10 md:flex-row md:gap-28 lg:flex-nowrap">
@@ -26,18 +29,20 @@ function Row({
             <p className=" mb-4 mt-4 text-sm font-normal text-grey">
               {content ?? ""}
             </p>
-            <p className=" mb-4 mt-4 text-sm font-normal text-grey">
-              Lorem ipsum dolor sit amet, consectetur adipiscing elit. Utelit
-              tellus, luctus nec ullamcorper mattis.Lorem ipsum dolor sit amet,
-              consectetur adipiscing elit. Utelit tellus, luctus nec ullamcorper
-              mattis.
-            </p>
           </div>
-          <div className="mt-6">
-            <Button className="w-36" variant={"accentDefault"} size={"default"}>
-              Read More
-            </Button>
-          </div>
+          {link && (
+            <div className="mt-6">
+              <Link href={link}>
+                <Button
+                  className="w-36"
+                  variant={"accentDefault"}
+                  size={"default"}
+                >
+                  Read More
+                </Button>
+              </Link>
+            </div>
+          )}
         </div>
       </div>
     </div>
