@@ -28,7 +28,7 @@ function Projects() {
   return (
     <div className="container my-12 w-full  bg-[#F8F4F3] pb-12 pt-28 text-center">
       <div className="flex flex-col items-center gap-2">
-        <StyledHeader title={"Best Works"} doubleLine />
+        <StyledHeader title={"Best Works"}  />
         <StyledHeader  title={"Project"} />
       </div>
       <div className="grid grid-cols-3 gap-7">
