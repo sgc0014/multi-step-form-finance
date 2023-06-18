@@ -4,7 +4,7 @@ import Message from "./Message";
 function index() {
   return (
     <div>
-      <div className="xs container flex  w-full flex-col-reverse  gap-16 align-middle md:h-[500px]  md:flex-row">
+      <div className="xs container flex w-full  flex-col   gap-16 align-middle">
         <About />
         <Message />
       </div>
