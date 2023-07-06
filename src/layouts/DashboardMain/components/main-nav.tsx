@@ -1,40 +1,47 @@
-import Link from "next/link"
+import Link from "next/link";
 
-import { cn } from "@/lib/utils"
+import { cn } from "@/lib/utils";
 
 export function MainNav({
   className,
   ...props
 }: React.HTMLAttributes<HTMLElement>) {
+  const sidebarNavItems = [
+    {
+      title: "Services",
+      href: "/dashboard/services",
+    },
+    {
+      title: "Account",
+      href: "/dashboard/settings/account",
+    },
+    {
+      title: "Appearance",
+      href: "/dashboard/settings/appearance",
+    },
+    {
+      title: "Notifications",
+      href: "/dashboard/settings/notifications",
+    },
+    {
+      title: "Display",
+      href: "/dashboard/settings/display",
+    },
+  ];
   return (
     <nav
       className={cn("flex items-center space-x-4 lg:space-x-6", className)}
       {...props}
     >
-      <Link
-        href="/dashboard"
-        className="text-sm font-medium transition-colors hover:text-primary"
-      >
-        Overview
-      </Link>
-      <Link
-        href="/dashboard/customers"
-        className="text-sm font-medium text-muted-foreground transition-colors hover:text-primary"
-      >
-        Customers
-      </Link>
-      <Link
-        href="/dashboard/products"
-        className="text-sm font-medium text-muted-foreground transition-colors hover:text-primary"
-      >
-        Products
-      </Link>
-      <Link
-        href="/dashboard/settings"
-        className="text-sm font-medium text-muted-foreground transition-colors hover:text-primary"
-      >
-        Settings
-      </Link>
+      {sidebarNavItems.map((el) => (
+        <Link
+          href={el.href}
+          className="text-sm font-medium transition-colors hover:text-primary"
+          key={el?.title}
+        >
+          {el?.title}
+        </Link>
+      ))}
     </nav>
-  )
+  );
 }

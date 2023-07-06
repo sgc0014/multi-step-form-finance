@@ -1,16 +1,16 @@
 import type { ReactElement } from "react";
 
-import Layout from "@/layouts/DashboardMain/main-layout";
-import DashboardView from "@/views/Manage/Dashboard";
+import NestedLayout from "@/layouts/DashboardMain/main-layout";
+import SettingsView from "@/views/Manage/Settings";
 
 import type { NextPageWithLayout } from "@/pages/_app";
 
-const DashboardPage: NextPageWithLayout = () => {
-  return <DashboardView />;
+const SettingsPage: NextPageWithLayout = () => {
+  return <SettingsView />;
 };
 
-export default DashboardPage;
+export default SettingsPage;
 
-DashboardPage.getLayout = function getLayout(page: ReactElement) {
-  return <Layout>{page}</Layout>;
+SettingsPage.getLayout = function getLayout(page: ReactElement) {
+  return <NestedLayout>{page}</NestedLayout>;
 };

@@ -70,3 +70,14 @@ model VerificationToken {
 
     @@unique([identifier, token])
 }
+
+model Service {   
+    id            String    @id @default(cuid())
+    title         String
+    content       String 
+    iconUrl       String?
+    createdAt     DateTime  @default(now())
+    updatedAt     DateTime  @updatedAt
+
+}
+   

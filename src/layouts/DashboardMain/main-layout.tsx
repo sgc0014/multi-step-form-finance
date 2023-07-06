@@ -4,6 +4,7 @@ import { MainNav } from "./components/main-nav";
 import { Search } from "./components/search";
 import TeamSwitcher from "./components/team-switcher";
 import { UserNav } from "./components/user-nav";
+import { Card } from "@/components/ui/card";
 
 interface MainLayoutProps {
   children: React.ReactNode;
@@ -15,7 +16,6 @@ function MainLayout({ children }: MainLayoutProps) {
       <div className="flex flex-col">
         <div className="border-b">
           <div className="flex h-16 items-center px-4">
-            <TeamSwitcher />
             <MainNav className="mx-6" />
             <div className="ml-auto flex items-center space-x-4">
               <Search />
@@ -24,7 +24,7 @@ function MainLayout({ children }: MainLayoutProps) {
           </div>
         </div>
       </div>
-      <main>{children}</main>
+      <main className="p-9">{children}</main>
     </>
   );
 }
