@@ -37,7 +37,7 @@ export default function Navbar({ home = false }) {
     },
     {
       name: "Our Strength ",
-      href: "/services",
+      href: "/strength",
       isIncluded: true,
     },
     {
