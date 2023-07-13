@@ -23,25 +23,66 @@ function Services() {
   ];
   return (
     <div className="container my-14 w-full text-center">
-      <div className="flex flex-col items-start gap-2 md:items-end">
-        <StyledHeader title="Our Strength" />
-        <StyledHeader
-          main
-          title={
-            <span>
-              Services To Solve All Kind
-              <br /> Of Business Problem
-            </span>
-          }
-        />
+      <div className="flex flex-col items-start text-left md:w-1/2  ">
+        <StyledHeader main title={"What We Do?"} />
+        <p className="mb-8 text-xl font-medium leading-8 text-grey">
+          Lorem ipsum dolor sit amet consectetur. Tincidunt blandit ut dolor sit
+          dictum et iaculis.
+        </p>
+        <div className="grid grid-cols-2 grid-rows-2 gap-6 ">
+          <QuickService
+            img={"/assets/images/landing/services/phone.svg"}
+            title={"Lorem ipsum"}
+            content={"Nulla vitae elit libero pharetra augue dapibus."}
+          />
+          <QuickService
+            img={"/assets/images/landing/services/phone.svg"}
+            title={"Lorem ipsum"}
+            content={"Nulla vitae elit libero pharetra augue dapibus."}
+          />
+          <QuickService
+            img={"/assets/images/landing/services/phone.svg"}
+            title={"Lorem ipsum"}
+            content={"Nulla vitae elit libero pharetra augue dapibus."}
+          />
+          <QuickService
+            img={"/assets/images/landing/services/phone.svg"}
+            title={"Lorem ipsum"}
+            content={"Nulla vitae elit libero pharetra augue dapibus."}
+          />
+        </div>
       </div>
-      <div className="flex flex-col gap-6 md:flex-row">
-        <Section1 />
-        <Section2 />
-        <Section3 />
+      <div className="md:w-1/2  ">
+        <div className="">
+
+        </div>
       </div>
     </div>
   );
 }
+
+export const QuickService = ({
+  img,
+  title,
+  content,
+}: {
+  img: string;
+  title: string;
+  content: string;
+}) => {
+  return (
+    <div className="flex items-center gap-6">
+      <div>
+        <div className="flex h-[60px] w-[60px] items-center justify-center rounded-[50%] bg-[#E0E9FA]">
+          <img src={img} alt="" />
+        </div>
+      </div>
+      <div className="">
+        <p className="text-lg font-bold leading-7 text-black">{title}</p>
+        <p className="font-medium text-[#60697B]">{content}</p>
+      </div>
+    </div>
+  );
+};
 
 export default Services;

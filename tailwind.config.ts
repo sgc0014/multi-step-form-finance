@@ -13,7 +13,7 @@ export default {
     },
     extend: {
       fontFamily: {
-        sans: ["'Epilogue'"],
+        sans: ["'Manrope'"],
         Roboto: ["'Roboto"],
       },
 
@@ -52,7 +52,7 @@ export default {
           foreground: "hsl(var(--accent-foreground))",
         },
         grey: {
-          DEFAULT: "#7A7A7A",
+          DEFAULT: "#60697B",
           foreground: "hsl(var(--accent-foreground))",
         },
         orange: {

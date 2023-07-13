@@ -16,8 +16,8 @@ function Testimonials() {
       <div className="xs container flex  w-full justify-between gap-16  align-middle lg:h-[500px]">
         <div className="w-full items-center  pt-12 md:w-1/2 ">
           <div>
-            <h1 className="mb-6  text-accent md:text-4xl">Testimonials</h1>
-            <h2 className="mb-6 text-2xl font-medium text-black md:text-6xl">
+            <h1 className="mb-6  text-accent md:text-base">Testimonials</h1>
+            <h2 className="mb-6 text-2xl font-medium text-black md:text-4xl">
               They Are Awesome!
             </h2>
             <Slider {...settings}>
@@ -35,11 +35,11 @@ function Testimonials() {
                 </p>
 
                 <div className="flex items-center gap-4">
-                  <div className="h-[8px] w-[31px] bg-orange" />
+                  <div className="h-[3px] w-[31px] bg-accent" />
                   <p className="text-xl font-medium text-accent md:text-3xl">
                     Jone Stones{" "}
                   </p>
-                  <p className="test-xs ml-4 font-medium text-accent md:text-base">
+                  <p className="ml-4 text-base font-medium text-accent md:text-base">
                     Chairman, ABC company
                   </p>
                 </div>
@@ -58,11 +58,11 @@ function Testimonials() {
                 </p>
 
                 <div className="flex items-center gap-4">
-                  <div className="h-[8px] w-[31px] bg-orange" />
-                  <p className="text-3xl font-medium text-accent">
+                  <div className="h-[3px] w-[31px] bg-accent" />
+                  <p className="text-xl font-medium text-accent md:text-3xl">
                     Jone Stones{" "}
                   </p>
-                  <p className="ml-4 text-base font-medium text-accent">
+                  <p className="ml-4 text-base font-medium text-accent md:text-base">
                     Chairman, ABC company
                   </p>
                 </div>

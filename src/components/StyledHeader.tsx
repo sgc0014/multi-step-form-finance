@@ -20,7 +20,7 @@ function StyledHeader({
     </h5>
   ) : (
     <h5
-      className={` li mb-3 text-left text-2xl  font-medium uppercase text-black  md:mb-7 md:text-4xl ${className}`}
+      className={` li mb-3  text-2xl  font-bold   text-black  md:mb-7 md:text-4xl ${className}`}
     >
       {title ?? ""}
     </h5>

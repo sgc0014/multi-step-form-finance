@@ -5,37 +5,32 @@ import React from "react";
 function Hero() {
   return (
     <div>
-      <div className="flex h-[100vh] w-full bg-[url('/assets/images/bg.png')]  bg-cover align-middle">
-        <div className="container flex   w-full align-middle">
-          <div className="flex  w-1/2 items-center ">
-            <div>
-              <StyledHeader title="Welcome to saannepal" />
-              <h1 className=" text-2xl font-medium text-black md:text-6xl">
-                Trust Us! We
-                <br /> Will Build Your Success{" "}
-              </h1>
-              <p className=" mb-4 mt-4 hidden font-normal md:block">
-                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut{" "}
-                <br /> elit tellus, luctus nec ullamcorper mattis.
-              </p>
-              <div className="mt-6">
-                <Button
-                  className="w-36"
-                  variant={"accentDefault"}
-                  size={"default"}
-                >
-                  Contact Us
-                </Button>
-              </div>
-            </div>
-          </div>
-          <div className="relative w-1/2 object-cover">
-            <img
-              className="absolute bottom-0 h-[calc(100vh-120px)] object-cover"
-              src={"/assets/images/landing/hero.png"}
-              alt={"hero"}
-            />
-          </div>
+      <div
+        className="bg-[linear-gradient(180deg, #0C4DA2 0%, rgba(30, 47, 205, 0) 100%); ] relative flex h-[100vh] w-full bg-[url('/assets/images/landing/hero.png')]
+bg-cover  bg-center align-middle"
+      >
+        <div
+          className="absolute inset-0"
+          style={{
+            background:
+              " linear-gradient(180deg, #0C4DA2 0%, rgba(30, 47, 205, 0) 100%)",
+          }}
+        ></div>
+        <div className="absolute left-[5vw] top-[24vh] max-w-[75%]  text-white">
+          <h2 className=" text-6xl font-extrabold leading-[70px]">
+            We are Ethical & Responsible Recruitment Agency in Nepal
+          </h2>
+          <p className=" mt-7 text-xl font-medium leading-[33.6px]">
+            One of the nepal most responsible and ethical recruitment agency. We
+            trust in value and work accordingly.
+          </p>
+          <Button
+            className="mt-14 w-36 rounded-full"
+            variant={"accentDefault"}
+            size={"default"}
+          >
+            Read More
+          </Button>
         </div>
       </div>
     </div>

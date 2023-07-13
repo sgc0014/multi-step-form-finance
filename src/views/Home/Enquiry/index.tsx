@@ -1,23 +1,18 @@
 import StyledHeader from "@/components/StyledHeader";
-import EnquiryForm from "./EnquiryForm";
 
 function Enquiry() {
   return (
     <div className="my-32">
       <div className="xs container mx-auto text-center">
-        <StyledHeader title="Contact us" />
+        <StyledHeader className="leading-[5px]" title="Contact us" />
         <StyledHeader
-          className="text-center"
+          className="text-left font-normal"
           main
-          title="Stay Connected With Us "
+          title="Lorem ipsum dolor sit amet consectetur."
         />
-        <StyledHeader className="text-center" main title="For Any Reason " />
-        <div className="xs container flex w-full flex-col  gap-16 align-middle md:h-[500px]  md:flex-row">
-          <div className=" md:w-1/2">
-            <EnquiryForm />
-          </div>
-          <div className=" md:w-1/2">
-            <p className=" mb-4 mt-10 text-left text-sm font-normal text-grey md:mt-20">
+        <div className="xs container flex w-full flex-col  justify-between text-left md:h-[500px]  md:flex-row">
+          <div className=" text-left md:w-1/2">
+            <p className=" mb-4 text-left text-sm font-normal text-grey">
               Lorem ipsum dolor sit amet, consectetur adipiscing elit.
               Suspendisse consequat tempor turpis, quis egestas ligula efficitur
               et. Donec at diam at nisl consectetur.Lorem ipsum dolor sit amet,
@@ -48,6 +43,19 @@ function Enquiry() {
                 </p>
               </div>
             </div>
+          </div>
+          <div className=" md:w-1/2">
+            {/* <EnquiryForm />
+             */}
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3534.826138913839!2d85.57834087629372!3d27.62990082890158!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39eb084846d2c98f%3A0xe2e4f867c495d31a!2sDhulikhel%20Mountain%20Resort!5e0!3m2!1sen!2snp!4v1682228892313!5m2!1sen!2snp"
+              height="450"
+              className="w-full  md:w-[550px]"
+              style={{
+                border: 0,
+              }}
+              loading="lazy"
+            ></iframe>
           </div>
         </div>
       </div>

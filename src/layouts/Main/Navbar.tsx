@@ -42,7 +42,7 @@ export default function Navbar({ home = false }) {
     },
     {
       name: "Career",
-      href: "/process",
+      href: "/jobs",
       isIncluded: true,
     },
 
@@ -51,15 +51,16 @@ export default function Navbar({ home = false }) {
       href: "/contact",
       isIncluded: true,
     },
+    {
+      name: "News and Events",
+      href: "/news",
+      isIncluded: true,
+    },
   ];
 
   return (
-    <header className={`fixed top-0 z-10 w-full ${!top && `shadow-lg`}`}>
-      <nav
-        className={` ${
-          !top ? "bg-white" : "bg-transparent"
-        } px-4 py-2.5 lg:px-6`}
-      >
+    <header className={`fixed top-0 z-10 w-full shadow-lg`}>
+      <nav className={` bg-white px-4 py-2.5 lg:px-6`}>
         <div className="mx-auto flex max-w-screen-xl flex-wrap items-center justify-between md:container">
           <Link href="/" className="flex items-center">
             <img

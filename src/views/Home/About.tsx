@@ -6,8 +6,15 @@ function About() {
   return (
     <div className="my-12 pt-1">
       <div className="xs container flex  w-full flex-col-reverse  gap-16 align-middle md:h-[500px]  md:flex-row">
+        <img
+          className="w-full object-cover md:w-1/3"
+          src={"/assets/images/landing/about.svg"}
+          alt={"hero"}
+        />
         <div className="w-full  items-center pt-12 ">
           <div>
+            <StyledHeader singleLine title="About us" />
+
             <h1 className="mb-6  text-4xl font-medium text-black">
               About SAAN NEPAL
             </h1>
@@ -30,7 +37,7 @@ function About() {
 
             <div className="mt-6">
               <Button
-                className="w-36"
+                className="w-36 rounded-full"
                 variant={"accentDefault"}
                 size={"default"}
               >
@@ -39,11 +46,6 @@ function About() {
             </div>
           </div>
         </div>
-        <img
-          className="w-full object-cover md:w-1/3"
-          src={"/assets/images/landing/about.svg"}
-          alt={"hero"}
-        />
       </div>
     </div>
   );

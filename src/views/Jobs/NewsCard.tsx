@@ -11,13 +11,15 @@ function NewsCard() {
         </CardContent>
 
         <CardHeader>
-          <p className="pb-3 text-left text-sm text-orange">
+          <p className="pb-3 text-left text-[12px] text-orange">
             19th May 2023 - 20th May 2023
           </p>
-          <h3 className="text-left text-base font-medium text-black">
+          <h3 className="text-left text-[14px] font-medium text-grey ">
             Vacancy title name
           </h3>
-          <p className="pt-3 text-left text-3xl text-grey">Company Name</p>
+          <p className="pt-3 text-left text-[19px] font-bold text-black ">
+            Company Name
+          </p>
           <a href="#">
             <p className="flex items-center justify-start pt-3 text-left text-sm font-medium text-accent">
               Learn more &#8594;
