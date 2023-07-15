@@ -39,8 +39,15 @@ export default {
           DEFAULT: "hsl(var(--muted))",
           foreground: "hsl(var(--muted-foreground))",
         },
+        altBlack:{
+          DEFAULT:'#343F52'
+        },
         accent: {
           DEFAULT: "#0C4DA2",
+          foreground: "hsl(var(--accent-foreground))",
+        },
+        lightBlue: {
+          DEFAULT: "#E0E9FA",
           foreground: "hsl(var(--accent-foreground))",
         },
         styledRed: {

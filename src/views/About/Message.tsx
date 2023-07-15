@@ -5,12 +5,12 @@ import React from "react";
 function Message() {
   return (
     <div className="my-12 pt-1">
+      <h1 className="mb-10  text-center text-[40px] font-bold text-black">
+        Message From Chairman
+      </h1>
       <div className="xs container flex  w-full flex-col-reverse  gap-16 align-middle md:h-[500px]  md:flex-row">
         <div className="w-full  items-center pt-12 ">
           <div>
-            <h1 className="mb-6  text-4xl font-medium text-black">
-              Message From Chairman
-            </h1>
             <p className=" mb-4 mt-4 text-sm font-normal text-grey">
               Lorem ipsum dolor sit amet, consectetur adipiscing elit. Utelit
               tellus, luctus nec ullamcorper mattis. Lorem ipsum dolor sit amet,
@@ -27,8 +27,6 @@ function Message() {
               consectetur adipiscing elit. Utelit tellus, luctus nec ullamcorper
               mattis.
             </p>
-
-          
           </div>
         </div>
         <img

@@ -22,7 +22,7 @@ function Services() {
     },
   ];
   return (
-    <div className="container my-14 w-full text-center">
+    <div className="container my-14 flex w-full text-center">
       <div className="flex flex-col items-start text-left md:w-1/2  ">
         <StyledHeader main title={"What We Do?"} />
         <p className="mb-8 text-xl font-medium leading-8 text-grey">
@@ -52,9 +52,29 @@ function Services() {
           />
         </div>
       </div>
-      <div className="md:w-1/2  ">
+      <div className="grid grid-cols-2 gap-5 md:w-1/2 ">
         <div className="">
+          <img
+            src="/assets/images/landing/services/1.png"
+            className="h-[205px] w-[197px] rounded-[8px] object-cover"
+            style={{ transform: "translateX(53px)" }}
+          />
+          <img
+            src="/assets/images/landing/services/2.png"
+            className="mt-[8px] h-[195px] w-[302px] rounded-[8px] object-cover"
+          />
+        </div>
 
+        <div className="">
+          <img
+            src="/assets/images/landing/services/4.png"
+            className="mt-[8px] h-[195px] w-[302px] rounded-[8px] object-cover"
+            style={{ transform: "translateX(-78px)" }}
+          />
+          <img
+            src="/assets/images/landing/services/3.png"
+            className="mt-[8px] h-[195px] w-[193px] rounded-[8px] object-cover"
+          />
         </div>
       </div>
     </div>
