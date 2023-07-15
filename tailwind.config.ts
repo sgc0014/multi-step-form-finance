@@ -39,8 +39,11 @@ export default {
           DEFAULT: "hsl(var(--muted))",
           foreground: "hsl(var(--muted-foreground))",
         },
-        altBlack:{
-          DEFAULT:'#343F52'
+        altBlack: {
+          DEFAULT: "#343F52",
+        },
+        altBlack1: {
+          DEFAULT: "#343434",
         },
         accent: {
           DEFAULT: "#0C4DA2",
@@ -73,6 +76,10 @@ export default {
         },
         altGrey: {
           DEFAULT: "#eee",
+          foreground: "hsl(var(--accent-foreground))",
+        },
+        altGrey2: {
+          DEFAULT: "#EAEAEA",
           foreground: "hsl(var(--accent-foreground))",
         },
         popover: {
