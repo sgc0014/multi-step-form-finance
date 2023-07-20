@@ -12,6 +12,8 @@ import "slick-carousel/slick/slick-theme.css";
 
 import "@/styles/globals.css";
 
+import "react-image-gallery/styles/css/image-gallery.css";
+
 export type NextPageWithLayout<P = {}, IP = P> = NextPage<P, IP> & {
   getLayout?: (page: ReactElement) => ReactNode;
 };
