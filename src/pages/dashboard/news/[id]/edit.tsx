@@ -1,0 +1,25 @@
+/* eslint-disable @typescript-eslint/no-unsafe-assignment */
+import type { ReactElement } from "react";
+
+import NestedLayout from "@/layouts/DashboardMain/setting-layout";
+import Services from "@/views/Manage/News/edit";
+
+import type { NextPageWithLayout } from "@/pages/_app";
+import { useRouter } from "next/router";
+import { api } from "@/utils/api";
+
+const SettingsPage: NextPageWithLayout = () => {
+  const router = useRouter();
+
+  const { data, isLoading, error } = api.news.findbyId.useQuery({
+    id: router.query.id as string,
+  });
+
+  return <Services newsData={data} />;
+};
+
+export default SettingsPage;
+
+SettingsPage.getLayout = function getLayout(page: ReactElement) {
+  return <NestedLayout>{page}</NestedLayout>;
+};

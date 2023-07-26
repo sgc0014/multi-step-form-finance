@@ -12,6 +12,10 @@ export const metadata: Metadata = {
 
 const sidebarNavItems = [
   {
+    title: "News",
+    href: "/dashboard/news",
+  },
+  {
     title: "Services",
     href: "/dashboard/services",
   },

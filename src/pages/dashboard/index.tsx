@@ -1,6 +1,6 @@
 import type { ReactElement } from "react";
 
-import NestedLayout from "@/layouts/DashboardMain/main-layout";
+import NestedLayout from "@/layouts/DashboardMain/setting-layout";
 import SettingsView from "@/views/Manage/Settings";
 
 import type { NextPageWithLayout } from "@/pages/_app";

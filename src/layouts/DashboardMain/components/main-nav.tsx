@@ -8,6 +8,10 @@ export function MainNav({
 }: React.HTMLAttributes<HTMLElement>) {
   const sidebarNavItems = [
     {
+      title: "News",
+      href: "/dashboard/news",
+    },
+    {
       title: "Services",
       href: "/dashboard/services",
     },
