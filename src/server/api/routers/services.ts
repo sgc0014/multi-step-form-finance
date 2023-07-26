@@ -128,7 +128,7 @@ export const serviceRouter = createTRPCRouter({
       z.object({
         id: z.string().uuid().optional(),
         title: z.string().min(1).max(32),
-        description: z.string().min(1),
+        content: z.string().min(1),
         iconUrl: z.string().optional(),
       })
     )
