@@ -1,8 +1,13 @@
-/* eslint-disable @typescript-eslint/restrict-plus-operands */
+/* eslint-disable */
 import multer from "multer";
 import path from "path";
 import fs from "fs";
-import { NextApiRequest, NextApiResponse } from "next";
+
+export const config = {
+  api: {
+    bodyParser: false,
+  },
+};
 
 const upload = multer({
   storage: multer.diskStorage({
@@ -17,13 +22,12 @@ const upload = multer({
 
 const uploadMiddleware = upload.single("file");
 
-const handler = async (req: NextApiRequest, res: NextApiResponse) => {
+const handler = async (req: any, res: any) => {
   if (req.method !== "POST") {
     return res.status(405).json({ message: "Method Not Allowed" });
   }
-  console.log("next req", req.file);
 
-  return new Promise((resolve, reject) => {
+  return new Promise<void>((resolve, reject) => {
     uploadMiddleware(req, res, (err) => {
       console.log("req", req.file);
       if (err instanceof multer.MulterError) {
