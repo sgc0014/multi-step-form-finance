@@ -42,7 +42,7 @@ export const newsRouter = createTRPCRouter({
       const limit = input.limit ?? 50;
       const offset = input.offset ?? 0;
 
-      const items = await ctx.prisma.service.findMany({
+      const items = await ctx.prisma.news.findMany({
         select: defaultNewsSelect,
         // get an extra item at the end which we'll use as next cursor
         take: limit + 1,
@@ -102,7 +102,7 @@ export const newsRouter = createTRPCRouter({
       return service;
     }),
 
-  create: protectedProcedure
+  create: publicProcedure
     .input(
       z.object({
         id: z.string().uuid().optional(),
@@ -122,10 +122,10 @@ export const newsRouter = createTRPCRouter({
       return news;
     }),
 
-  update: protectedProcedure
+  update: publicProcedure
     .input(
       z.object({
-        id: z.string().uuid().optional(),
+        id: z.string(),
         title: z.string().min(1).max(32),
         imgUrl: z.string().optional(),
       })
@@ -134,8 +134,8 @@ export const newsRouter = createTRPCRouter({
       const data = {
         ...input,
       };
-
-      const service = await ctx.prisma.service.update({
+      console.log("data", data);
+      const service = await ctx.prisma.news.update({
         where: {
           id: input.id,
         },
@@ -145,7 +145,7 @@ export const newsRouter = createTRPCRouter({
       return service;
     }),
 
-  delete: protectedProcedure
+  delete: publicProcedure
     .input(
       z.object({
         id: z.string(),

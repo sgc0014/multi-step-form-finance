@@ -1,3 +1,4 @@
+/* eslint-disable @typescript-eslint/no-unsafe-assignment */
 import type { ReactElement } from "react";
 
 import NestedLayout from "@/layouts/DashboardMain/setting-layout";
@@ -7,11 +8,27 @@ import type { NextPageWithLayout } from "@/pages/_app";
 import { api } from "@/utils/api";
 
 const SettingsPage: NextPageWithLayout = () => {
-  const { data, isLoading, error } = api.news.list.useQuery({
+  const {
+    data: newsData,
+    isLoading,
+    error,
+  } = api.news.list.useQuery({
     limit: 10,
   });
 
-  return <Services />;
+  let data:any = [];
+
+  if (newsData?.items !== undefined) {
+    data = newsData?.items?.map((item) => {
+      return {
+        id: item.id,
+        imgUrl: item.imgUrl,
+        title: item.title,
+      };
+    });
+  }
+  console.log("data", data);
+  return <Services data={data} />;
 };
 
 export default SettingsPage;

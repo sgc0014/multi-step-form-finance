@@ -1,3 +1,6 @@
+/* eslint-disable @typescript-eslint/no-unsafe-member-access */
+/* eslint-disable @typescript-eslint/restrict-template-expressions */
+/* eslint-disable @typescript-eslint/no-floating-promises */
 /* eslint-disable @typescript-eslint/no-unsafe-assignment */
 
 import { Metadata } from "next";
@@ -23,25 +26,36 @@ import { MoreHorizontal } from "lucide-react";
 import { useState } from "react";
 import { Card } from "@/components/ui/card";
 import Link from "next/link";
+import { useRouter } from "next/router";
 
-export default function TaskPage() {
+export default function TaskPage({ data }: any) {
+  const router = useRouter();
   const [deleteItem, setDeleteItem] = useState<any>(null);
+  console.log("data", data);
 
   const clickHandler = (state: any) => {
-    return;
+    router.push(`/dashboard/news/${state?.id}/edit`)
   };
   const columns: ColumnDef<{ id: string }>[] = [
     {
-      accessorKey: "text",
-      header: "Id",
-    },
-    {
-      accessorKey: "name",
+      accessorKey: "title",
       header: "Name",
     },
     {
-      accessorKey: "text",
-      header: "Description",
+      accessorKey: "imgUrl",
+      header: "Image",
+      cell: ({ row }) => {
+        const image: string = row.getValue("imgUrl");
+        const title: string = row.getValue("title");
+        console.log("row", image);
+        return (
+          <img
+            className="inline-block h-12 w-12 rounded-full ring-2 ring-white"
+            src={image}
+            alt={title}
+          />
+        );
+      },
     },
     {
       id: "actions",
@@ -102,7 +116,7 @@ export default function TaskPage() {
             <Button>Add News</Button>
           </Link>
         </div>
-        <DataTable data={[]} columns={columns} />
+        <DataTable data={data} columns={columns} />
       </div>
     </>
   );

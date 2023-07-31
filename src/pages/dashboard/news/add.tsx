@@ -6,6 +6,7 @@ import Services from "@/views/Manage/News/add";
 import type { NextPageWithLayout } from "@/pages/_app";
 
 const SettingsPage: NextPageWithLayout = () => {
+  
   return <Services />;
 };
 

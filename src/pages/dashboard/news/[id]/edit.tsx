@@ -15,7 +15,7 @@ const SettingsPage: NextPageWithLayout = () => {
     id: router.query.id as string,
   });
 
-  return <Services newsData={data} />;
+  return data && <Services newsData={data} />;
 };
 
 export default SettingsPage;

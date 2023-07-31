@@ -98,7 +98,7 @@ const SingleUpload = ({
             {myFiles ? (
               <>
                 <img
-                  className="shadow-soft-3xl mt-4 max-h-[300px] w-full rounded-xl"
+                  className="shadow-soft-3xl mt-4 max-h-[300px] w-full rounded-xl object-cover"
                   src={myFiles?.preview}
                   alt="product_image"
                 />

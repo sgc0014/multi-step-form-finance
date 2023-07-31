@@ -90,7 +90,7 @@ export const documentsRouter = createTRPCRouter({
       const { id, type } = input;
       const where = type === "slug" ? { slug: id } : { id };
 
-      const service = await ctx.prisma.news.findUnique({
+      const service = await ctx.prisma.documents.findUnique({
         where: where,
         select: defaultDocumentssSelect,
       });
@@ -103,7 +103,7 @@ export const documentsRouter = createTRPCRouter({
       return service;
     }),
 
-  create: protectedProcedure
+  create: publicProcedure
     .input(
       z.object({
         id: z.string().uuid().optional(),
@@ -117,17 +117,17 @@ export const documentsRouter = createTRPCRouter({
         ...input,
       };
 
-      const news = await ctx.prisma.news.create({
+      const news = await ctx.prisma.documents.create({
         data: data,
         select: defaultDocumentssSelect,
       });
       return news;
     }),
 
-  update: protectedProcedure
+  update: publicProcedure
     .input(
       z.object({
-        id: z.string().uuid().optional(),
+        id: z.string(),
         title: z.string().min(1).max(32),
         imgUrl: z.string().optional(),
         type: z.string(),
@@ -148,7 +148,7 @@ export const documentsRouter = createTRPCRouter({
       return service;
     }),
 
-  delete: protectedProcedure
+  delete: publicProcedure
     .input(
       z.object({
         id: z.string(),

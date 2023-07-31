@@ -41,12 +41,12 @@ export default function TaskPage({ newsData }: any) {
   const [imageUploading, setImageUploading] = useState<boolean>(false);
 
   useEffect(() => {
-    if (newsData.imgUrl) {
-      setFeaturedImage({ raw: null, preview: newsData.imgUrl });
+    if (newsData?.imgUrl) {
+      setFeaturedImage({ raw: null, preview: newsData?.imgUrl });
     }
-  }, [newsData.imgUrl]);
+  }, [newsData?.imgUrl]);
 
-  const { mutate, error } = api.news.create.useMutation({
+  const { mutate, error } = api.news.update.useMutation({
     onSuccess: () => {
       router.reload();
     },
@@ -58,6 +58,7 @@ export default function TaskPage({ newsData }: any) {
 
   const onSubmit = (values: any) => {
     mutate({
+      id: newsData?.id,
       title: values.name,
       imgUrl: featuredImage?.preview ?? "",
     });
