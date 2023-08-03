@@ -1,3 +1,4 @@
+/* eslint-disable @typescript-eslint/no-unsafe-assignment */
 import { type NextPage } from "next";
 import { signIn, signOut, useSession } from "next-auth/react";
 import Head from "next/head";
@@ -7,6 +8,25 @@ import News from "@/views/News";
 import Main from "@/layouts/Main";
 
 const CodePage: NextPage = () => {
+  const {
+    data: newsData,
+    error,
+  } = api.news.list.useQuery({
+    limit: 10,
+  });
+
+  let data:any = [];
+
+  if (newsData?.items !== undefined) {
+    data = newsData?.items?.map((item) => {
+      return {
+        id: item.id,
+        imgUrl: item.imgUrl,
+        title: item.title,
+      };
+    });
+  }
+  console.log("data", data);
   
   return (
     <>
@@ -16,7 +36,7 @@ const CodePage: NextPage = () => {
         <link rel="icon" href="/favicon.ico" />
       </Head>
       <Main>
-        <News />
+        <News data={data} />
       </Main>
     </>
   );

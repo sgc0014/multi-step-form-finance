@@ -2,6 +2,7 @@ import About from "./About";
 import Certificate from "./Certificate";
 import Message from "./Message";
 import InfoSection from "./Info";
+import Services from "./Services";
 
 function index() {
   return (
@@ -11,6 +12,7 @@ function index() {
         <Message />
         <Certificate />
         <InfoSection />
+        {/* <Services /> */}
       </div>
     </div>
   );

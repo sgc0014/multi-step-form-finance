@@ -1,6 +1,9 @@
+/* eslint-disable @typescript-eslint/no-unsafe-call */
+/* eslint-disable @typescript-eslint/no-unsafe-assignment */
+/* eslint-disable @typescript-eslint/no-unsafe-member-access */
 import NewsCard from "./NewsCard";
 
-function index() {
+function index({ data }:any) {
   return (
     <div>
       <h1 className="mb-4 mt-32 text-center text-[48px] font-bold text-black">
@@ -11,11 +14,9 @@ function index() {
         interdum tristique.
       </p>
       <div className="xs container mt-6 flex  w-full flex-col-reverse  gap-16 align-middle md:flex-row">
-        <div className="grid grid-cols-3 grid-rows-3 gap-10">
-          <NewsCard />
-          <NewsCard />
-          <NewsCard />
-          <NewsCard />
+        <div className="grid grid-cols-3  gap-10">
+          {data &&
+            data?.map((item: any) => <NewsCard key={item?.id} item={item} />)}
         </div>
       </div>
     </div>
