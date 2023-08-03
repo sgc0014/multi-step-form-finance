@@ -1,3 +1,4 @@
+/* eslint-disable @typescript-eslint/restrict-plus-operands */
 /* eslint-disable @typescript-eslint/no-unsafe-member-access */
 /* eslint-disable @typescript-eslint/restrict-template-expressions */
 /* eslint-disable @typescript-eslint/no-floating-promises */
@@ -27,14 +28,13 @@ import { useState } from "react";
 import { Card } from "@/components/ui/card";
 import Link from "next/link";
 import { useRouter } from "next/router";
+import { api } from "@/utils/api";
 
 export default function TaskPage({ data }: any) {
   const router = useRouter();
-  const [deleteItem, setDeleteItem] = useState<any>(null);
-  console.log("data", data);
 
   const clickHandler = (state: any) => {
-    router.push(`/dashboard/news/${state?.id}/edit`)
+    router.push(`/dashboard/news/${state?.id}/edit`);
   };
   const columns: ColumnDef<{ id: string }>[] = [
     {
@@ -86,6 +86,28 @@ export default function TaskPage({ data }: any) {
       },
     },
   ];
+
+  const [deleteItem, setDeleteItem] = useState<any>(null);
+
+  const { mutate, isLoading: deleteLoading } = api.news.delete.useMutation({
+    onSuccess: () => {
+      router.reload();
+    },
+    onError: () => {
+      alert("Error");
+    },
+  });
+
+  const deleteAction = (item: any) => {
+    mutate({
+      id: item?.id,
+    });
+  };
+
+  const cancelDelete = () => {
+    setDeleteItem(null);
+  };
+
   return (
     <>
       <div className="md:hidden">
@@ -116,7 +138,18 @@ export default function TaskPage({ data }: any) {
             <Button>Add News</Button>
           </Link>
         </div>
-        <DataTable data={data} columns={columns} />
+        <DataTable
+          data={data}
+          columns={columns}
+          deleteItem={deleteItem}
+          onDelete={deleteAction}
+          onDeleteDecline={cancelDelete}
+          onCloseDelete={cancelDelete}
+          deleteTitle={
+            "Are you sure you want to delete the " + deleteItem?.title + " ?"
+          }
+          deleteLoading={deleteLoading}
+        />
       </div>
     </>
   );

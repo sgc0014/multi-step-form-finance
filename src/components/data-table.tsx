@@ -1,3 +1,4 @@
+/* eslint-disable @typescript-eslint/no-unsafe-assignment */
 /* eslint-disable @typescript-eslint/no-unsafe-call */
 import * as React from "react";
 import {
@@ -9,7 +10,7 @@ import {
   getCoreRowModel,
   getFacetedRowModel,
   getFacetedUniqueValues,
-  getFilteredRowModel, 
+  getFilteredRowModel,
   getPaginationRowModel,
   getSortedRowModel,
   useReactTable,
@@ -24,16 +25,29 @@ import {
   TableRow,
 } from "@/components/ui/table";
 
-import { DataTablePagination } from "../components/data-table-pagination"
+import { DataTablePagination } from "../components/data-table-pagination";
+import ConfirmDialog from "./ConfirmationDialog";
 
 interface DataTableProps<TData, TValue> {
   columns: ColumnDef<TData, TValue>[];
   data: TData[];
+  deleteItem?: any;
+  onDelete?: (value: any) => void;
+  onDeleteDecline?: () => void;
+  onCloseDelete?: (value: any) => void;
+  deleteTitle?: string;
+  deleteLoading?: boolean;
 }
 
 export function DataTable<TData, TValue>({
   columns,
   data,
+  deleteItem,
+  onDelete,
+  onDeleteDecline,
+  onCloseDelete,
+  deleteTitle,
+  deleteLoading,
 }: DataTableProps<TData, TValue>) {
   const [rowSelection, setRowSelection] = React.useState({});
   const [columnVisibility, setColumnVisibility] =
@@ -67,7 +81,15 @@ export function DataTable<TData, TValue>({
 
   return (
     <div className="space-y-4">
- <div className="rounded-md border">
+      <ConfirmDialog
+        open={deleteItem}
+        onConfirm={onDelete}
+        onDecline={onDeleteDecline}
+        setOpen={onCloseDelete}
+        title={deleteTitle}
+        loading={deleteLoading}
+      />
+      <div className="rounded-md border">
         <Table>
           <TableHeader>
             {table.getHeaderGroups().map((headerGroup) => (

@@ -152,7 +152,7 @@ export const newsRouter = createTRPCRouter({
       })
     )
     .mutation(async ({ ctx, input }) => {
-      await ctx.prisma.service.delete({
+      await ctx.prisma.news.delete({
         where: {
           id: input.id,
         },
