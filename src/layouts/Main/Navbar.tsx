@@ -2,8 +2,11 @@
 import React, { useEffect, useState } from "react";
 import Link from "next/link";
 import { useRouter } from "next/router";
-
-import * as PopoverPrimitive from "@radix-ui/react-popover";
+import {
+  Popover,
+  PopoverContent,
+  PopoverTrigger,
+} from "@/components/ui/popover";
 
 export default function Navbar({ home = false }) {
   const router = useRouter();
@@ -142,29 +145,103 @@ export default function Navbar({ home = false }) {
                   (route.isIncluded && pathname.includes(route.href));
                 return route?.popover ? (
                   <div>
-                    <PopoverPrimitive.Root>
-                      <PopoverPrimitive.Trigger>
+                    <Popover>
+                      <PopoverTrigger>
                         {" "}
-                        <li key={route.name}>
-                          <Link
-                            href={route.href}
-                            className={`text-sm font-medium text-black
+                        <li
+                          className={`text-sm font-medium text-black
+                          ${
+                            active
+                              ? "decoration-accentPrimary  block rounded py-2 pl-3  pr-4  underline underline-offset-8 ease-in lg:bg-transparent lg:p-0"
+                              : "block border-b border-gray-100 py-2 pl-3  pr-4 lg:border-0 lg:p-0 lg:hover:bg-transparent"
+                          }`}
+                          key={route.name}
+                        >
+                          {route.name}
+                        </li>
+                      </PopoverTrigger>
+
+                      <PopoverContent className="w-[40vw]">
+                        <div className="min-h-28 flex  py-4">
+                          <div className="flex w-[40%] flex-col gap-4 border-r-[1px] border-altGrey3  ">
+                            <Link
+                              href={"/about#who"}
+                              className={`text-sm font-medium text-black
                         ${
                           active
-                            ? "decoration-accentPrimary  block rounded py-2 pl-3  pr-4  underline underline-offset-8 ease-in lg:bg-transparent lg:p-0"
-                            : "block border-b border-gray-100 py-2 pl-3  pr-4 lg:border-0 lg:p-0 lg:hover:bg-transparent"
+                            ? "decoration-accentPrimary  block rounded py-2 pl-3  pr-4   ease-in lg:bg-transparent lg:p-0"
+                            : "block border-b  py-2 pl-3  pr-4 lg:border-0 lg:p-0 lg:hover:bg-transparent"
                         }`}
-                            aria-current="page"
-                          >
-                            {route.name}
-                          </Link>
-                        </li>
-                      </PopoverPrimitive.Trigger>
-
-                      <PopoverPrimitive.Portal>
-                        <PopoverPrimitive.Content>…</PopoverPrimitive.Content>
-                      </PopoverPrimitive.Portal>
-                    </PopoverPrimitive.Root>
+                              aria-current="page"
+                            >
+                              Who we Are
+                            </Link>
+                            <Link
+                              href={"/about#message"}
+                              className={`text-sm font-medium text-black
+                        ${
+                          active
+                            ? "decoration-accentPrimary  block rounded py-2 pl-3  pr-4   ease-in lg:bg-transparent lg:p-0"
+                            : "block border-b  py-2 pl-3  pr-4 lg:border-0 lg:p-0 lg:hover:bg-transparent"
+                        }`}
+                              aria-current="page"
+                            >
+                              Message from Chairman
+                            </Link>
+                          </div>
+                          <div className="flex w-[60%] flex-col gap-4  pl-9 pr-3 ">
+                            <Link
+                              href={"/about#who"}
+                              className={`text-sm font-medium text-black
+                        ${
+                          active
+                            ? "decoration-accentPrimary  block rounded py-2 pl-3  pr-4   ease-in lg:bg-transparent lg:p-0"
+                            : "block border-b  py-2 pl-3  pr-4 lg:border-0 lg:p-0 lg:hover:bg-transparent"
+                        }`}
+                              aria-current="page"
+                            >
+                              Legal Document
+                            </Link>
+                            <Link
+                              href={"/about#message"}
+                              className={`text-sm font-medium text-black
+                        ${
+                          active
+                            ? "decoration-accentPrimary  block rounded py-2 pl-3  pr-4   ease-in lg:bg-transparent lg:p-0"
+                            : "block border-b  py-2 pl-3  pr-4 lg:border-0 lg:p-0 lg:hover:bg-transparent"
+                        }`}
+                              aria-current="page"
+                            >
+                              Document required
+                            </Link>
+                            <Link
+                              href={"/about#message"}
+                              className={`text-sm font-medium text-black
+                        ${
+                          active
+                            ? "decoration-accentPrimary  block rounded py-2 pl-3  pr-4   ease-in lg:bg-transparent lg:p-0"
+                            : "block border-b  py-2 pl-3  pr-4 lg:border-0 lg:p-0 lg:hover:bg-transparent"
+                        }`}
+                              aria-current="page"
+                            >
+                              Workforce
+                            </Link>
+                            <Link
+                              href={"/about#message"}
+                              className={`text-sm font-medium text-black
+                        ${
+                          active
+                            ? "decoration-accentPrimary  block rounded py-2 pl-3  pr-4   ease-in lg:bg-transparent lg:p-0"
+                            : "block border-b  py-2 pl-3  pr-4 lg:border-0 lg:p-0 lg:hover:bg-transparent"
+                        }`}
+                              aria-current="page"
+                            >
+                              Clients
+                            </Link>
+                          </div>
+                        </div>
+                      </PopoverContent>
+                    </Popover>
                   </div>
                 ) : (
                   <li key={route.name}>

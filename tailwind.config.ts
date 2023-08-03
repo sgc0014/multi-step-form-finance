@@ -82,6 +82,10 @@ export default {
           DEFAULT: "#EAEAEA",
           foreground: "hsl(var(--accent-foreground))",
         },
+        altGrey3: {
+          DEFAULT: "#EBE6DBC9",
+          foreground: "hsl(var(--accent-foreground))",
+        },
         popover: {
           DEFAULT: "hsl(var(--popover))",
           foreground: "hsl(var(--popover-foreground))",
