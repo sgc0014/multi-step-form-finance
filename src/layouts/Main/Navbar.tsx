@@ -149,7 +149,7 @@ export default function Navbar({ home = false }) {
                       <PopoverTrigger>
                         {" "}
                         <li
-                          className={`text-sm font-medium text-black
+                          className={`text-sm font-medium text-black w-full
                           ${
                             active
                               ? "decoration-accentPrimary  block rounded py-2 pl-3  pr-4  underline underline-offset-8 ease-in lg:bg-transparent lg:p-0"
@@ -164,7 +164,7 @@ export default function Navbar({ home = false }) {
                       <PopoverContent className="w-[40vw]">
                         <div className="min-h-28 flex  py-4">
                           <div className="flex w-[40%] flex-col gap-4 border-r-[1px] border-altGrey3  ">
-                            <Link
+                          <Link
                               href={"/about#who"}
                               className={`text-sm font-medium text-black
                         ${
@@ -174,7 +174,7 @@ export default function Navbar({ home = false }) {
                         }`}
                               aria-current="page"
                             >
-                              Who we Are
+                              Who we are
                             </Link>
                             <Link
                               href={"/about#message"}
@@ -191,7 +191,7 @@ export default function Navbar({ home = false }) {
                           </div>
                           <div className="flex w-[60%] flex-col gap-4  pl-9 pr-3 ">
                             <Link
-                              href={"/about#who"}
+                              href={"/certificates"}
                               className={`text-sm font-medium text-black
                         ${
                           active
@@ -203,7 +203,7 @@ export default function Navbar({ home = false }) {
                               Legal Document
                             </Link>
                             <Link
-                              href={"/about#message"}
+                              href={"/documents"}
                               className={`text-sm font-medium text-black
                         ${
                           active
@@ -227,7 +227,7 @@ export default function Navbar({ home = false }) {
                               Workforce
                             </Link>
                             <Link
-                              href={"/about#message"}
+                              href={"/clients"}
                               className={`text-sm font-medium text-black
                         ${
                           active

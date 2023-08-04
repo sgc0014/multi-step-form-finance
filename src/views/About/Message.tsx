@@ -4,7 +4,7 @@ import React from "react";
 
 function Message() {
   return (
-    <div className="my-12 pt-1">
+    <div className="my-12 pt-1" id={'message'}>
       <h1 className="mb-10  text-center text-[40px] font-bold text-black">
         Message From Chairman
       </h1>
