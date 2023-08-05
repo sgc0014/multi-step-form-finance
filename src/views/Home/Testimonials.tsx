@@ -1,3 +1,4 @@
+/* eslint-disable react/no-unescaped-entities */
 import StyledHeader from "@/components/StyledHeader";
 import { Button } from "@/components/ui/button";
 import React from "react";
@@ -23,21 +24,23 @@ function Testimonials() {
             <Slider {...settings}>
               <div>
                 <p className=" mb-4 mt-4 text-sm font-normal text-grey">
-                  Lorem ipsum dolor sit amet, consectetur adipiscing elit.
-                  Utelit tellus, luctus nec ullamcorper mattis. Lorem ipsum
-                  dolor sit amet, consectetur adipiscing elit. Utelit tellus,
-                  luctus nec ullamcorper mattis.Lorem ipsum dolor sit amet,
-                  consectetur adipiscing elit. Utelit tellus, luctus nec
-                  ullamcorper mattis.Lorem ipsum dolor sit amet, consectetur
-                  adipiscing elit. Utelit tellus, luctus nec ullamcorper
-                  mattis.Lorem ipsum dolor sit amet, consectetur adipiscing
-                  elit. Utelit tellus, luctus nec ullamcorper mattis.
+                  We would like to express our utmost satisfaction in
+                  collaborating with your esteemed team at SAAN Nepal. The
+                  exceptional professionalism exhibited by your team has
+                  surpassed industry standards and our own expectations. Working
+                  with a firm that not only comprehends and accommodates
+                  customer requests, but also adds value through innovative
+                  approaches and ideas, has been a true pleasure. We sincerely
+                  appreciate and are genuinely delighted by your diligent
+                  efforts, viewing this partnership as the initiation of a
+                  long-term mutually advantageous relationship. Thank you for
+                  your outstanding contributions!
                 </p>
 
                 <div className="flex items-center gap-4">
                   <div className="h-[3px] w-[31px] bg-accent" />
                   <p className="text-xl font-medium text-accent md:text-3xl">
-                    Jone Stones{" "}
+                    (Client A)
                   </p>
                   <p className="ml-4 text-base font-medium text-accent md:text-base">
                     Chairman, ABC company
@@ -46,21 +49,41 @@ function Testimonials() {
               </div>
               <div>
                 <p className=" mb-4 mt-4 text-sm font-normal text-grey">
-                  Lorem ipsum dolor sit amet, consectetur adipiscing elit.
-                  Utelit tellus, luctus nec ullamcorper mattis. Lorem ipsum
-                  dolor sit amet, consectetur adipiscing elit. Utelit tellus,
-                  luctus nec ullamcorper mattis.Lorem ipsum dolor sit amet,
-                  consectetur adipiscing elit. Utelit tellus, luctus nec
-                  ullamcorper mattis.Lorem ipsum dolor sit amet, consectetur
-                  adipiscing elit. Utelit tellus, luctus nec ullamcorper
-                  mattis.Lorem ipsum dolor sit amet, consectetur adipiscing
-                  elit. Utelit tellus, luctus nec ullamcorper mattis.
+                  Over the course of 8 years, our experience working with SAAN
+                  Nepal has been nothing short of exceptional. The team's
+                  consistent responsiveness and invaluable support have
+                  streamlined the recruitment process, offering us ease and
+                  peace of mind. We confidently recommend SAAN Nepal to any
+                  organization seeking superior staffing solutions in Nepal, as
+                  they consistently deliver top-quality results.
                 </p>
 
                 <div className="flex items-center gap-4">
                   <div className="h-[3px] w-[31px] bg-accent" />
                   <p className="text-xl font-medium text-accent md:text-3xl">
-                    Jone Stones{" "}
+                    (Client B)
+                  </p>
+                  <p className="ml-4 text-base font-medium text-accent md:text-base">
+                    Chairman, ABC company
+                  </p>
+                </div>
+              </div>
+              <div>
+                <p className=" mb-4 mt-4 text-sm font-normal text-grey">
+                  We express our heartfelt gratitude for your long standing
+                  partnership since 2013. Your exceptional services have
+                  consistently met our expectations, and we trust in your
+                  continued provision of foreign worker recruitment services
+                  characterized by quality, efficiency, integrity, and
+                  transparency. It has been a true pleasure conducting business
+                  with you, and we eagerly anticipate a continued fruitful and
+                  trustworthy collaboration in the future.
+                </p>
+
+                <div className="flex items-center gap-4">
+                  <div className="h-[3px] w-[31px] bg-accent" />
+                  <p className="text-xl font-medium text-accent md:text-3xl">
+                    (Client C)
                   </p>
                   <p className="ml-4 text-base font-medium text-accent md:text-base">
                     Chairman, ABC company

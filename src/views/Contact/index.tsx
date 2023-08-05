@@ -11,14 +11,13 @@ function Contact() {
             <StyledHeader
               className="text-left font-normal"
               main
-              title="Lorem ipsum dolor sit amet consectetur."
+              title="Stay connected with us for any reason"
             />
             <p className=" mb-4 text-left text-sm font-normal text-grey">
-              Lorem ipsum dolor sit amet, consectetur adipiscing elit.
-              Suspendisse consequat tempor turpis, quis egestas ligula efficitur
-              et. Donec at diam at nisl consectetur.Lorem ipsum dolor sit amet,
-              consectetur adipiscing elit. Suspendisse consequat tempor turpis,
-              quis egestas ligula efficitur et.
+              We are delighted to engage in a comprehensive discussion about the
+              requirements of your organization. If you require any additional
+              information, please feel free to contact us at your convenience or
+              fill the form and we will give you a call.
             </p>
             <div className="pt-5 md:pl-11 md:pt-12">
               <div className="flex  items-center gap-4 md:gap-7">

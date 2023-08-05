@@ -7,37 +7,39 @@ function How() {
       <StyledHeader main title={"How We Do It?"} />
 
       <p className="mb-8 text-xl font-medium leading-8 text-grey">
-        Lorem ipsum dolor sit amet consectetur. Tincidunt blandit ut dolor sit
-        dictum et iaculis.
+        Our recipe for success lies in our meticulous planning, unwavering
+        commitment, and continuous innovation. By combining these elements, we
+        consistently deliver exceptional results for our clients, setting the
+        stage for their achievement and our own growth.
       </p>
       <div className="grid grid-cols-4">
         <Stepper
           count={"01"}
-          title={"Lorem ipsum"}
+          title={"Right person"}
           content={
-            "Nulla vitae elit libero elit non porta gravida eget metus cras. Aenean eu leo quam. Pellentesque ornare."
+            "We diligently ensure that each candidate is a suitable fit for the job, meticulously assessing their qualifications and suitability to ensure optimal alignment."
           }
         />
         <Stepper
           count={"02"}
-          title={"Lorem ipsum"}
+          title={"Right place"}
           content={
-            "Nulla vitae elit libero elit non porta gravida eget metus cras. Aenean eu leo quam. Pellentesque ornare."
+            "We prioritize the alignment between candidates and their prospective workplaces, meticulously ensuring that the chosen environment is conducive to their professional development and overall satisfaction."
           }
         />
         <Stepper
           count={"03"}
-          title={"Lorem ipsum"}
+          title={"Right time"}
           content={
-            "Nulla vitae elit libero elit non porta gravida eget metus cras. Aenean eu leo quam. Pellentesque ornare."
+            "We guarantee timely completion of every job, providing significant benefits to both our candidates and clients. This commitment to punctuality not only ensures candidates' satisfaction by delivering opportunities promptly, but also contributes to our clients' success by meeting their staffing needs efficiently."
           }
         />
         <Stepper
           last={true}
           count={"04"}
-          title={"Lorem ipsum"}
+          title={"Consistency"}
           content={
-            "Nulla vitae elit libero elit non porta gravida eget metus cras. Aenean eu leo quam. Pellentesque ornare."
+            "Our key to achieving success stems from our consistent practice of placing individuals with the right skills and qualifications in suitable positions at the opportune moment."
           }
         />
       </div>

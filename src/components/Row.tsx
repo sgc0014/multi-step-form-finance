@@ -1,4 +1,4 @@
-import React from "react";
+import React, { ReactNode } from "react";
 import { Button } from "@/components/ui/button";
 import Link from "next/link";
 
@@ -11,7 +11,7 @@ function Row({
 }: {
   imgUrl: string;
   title: string;
-  content: string;
+  content: ReactNode | string;
   reverse?: boolean;
   link?: string | null;
 }) {

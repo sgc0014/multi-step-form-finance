@@ -26,28 +26,28 @@ function Services() {
       <div className="flex flex-col items-start text-left md:w-1/2  ">
         <StyledHeader main title={"What We Do?"} />
         <p className="mb-8 text-xl font-medium leading-8 text-grey">
-          Lorem ipsum dolor sit amet consectetur. Tincidunt blandit ut dolor sit
-          dictum et iaculis.
+        SAAN Nepal has established itself as a reputable and reliable entity in the overseas recruitment industry, delivering a seamless and rewarding staffing journey for both job-seekers and employers alike.
+
         </p>
         <div className="grid grid-cols-2 grid-rows-2 gap-6 ">
           <QuickService
             img={"/assets/images/landing/services/phone.svg"}
-            title={"Lorem ipsum"}
+            title={"Overseas Recruitment"}
             content={"Nulla vitae elit libero pharetra augue dapibus."}
           />
           <QuickService
             img={"/assets/images/landing/services/phone.svg"}
-            title={"Lorem ipsum"}
+            title={"Consulting"}
             content={"Nulla vitae elit libero pharetra augue dapibus."}
           />
           <QuickService
             img={"/assets/images/landing/services/phone.svg"}
-            title={"Lorem ipsum"}
+            title={"Pre-Departure Training"}
             content={"Nulla vitae elit libero pharetra augue dapibus."}
           />
           <QuickService
             img={"/assets/images/landing/services/phone.svg"}
-            title={"Lorem ipsum"}
+            title={"Independent Third Party Hotline"}
             content={"Nulla vitae elit libero pharetra augue dapibus."}
           />
         </div>

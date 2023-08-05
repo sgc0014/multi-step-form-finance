@@ -10,8 +10,8 @@ function index({ data }:any) {
         News & Updates
       </h1>
       <p className="mb-20  text-center text-base leading-8 text-grey">
-        Lorem ipsum dolor sit amet consectetur. Et pulvinar sit a fermentum
-        interdum tristique.
+      Stay informed and up-to-date with the latest news and updates from our company. We regularly share valuable insights, industry trends, and exciting developments that impact our clients and partners.
+
       </p>
       <div className="xs container mt-6 flex  w-full flex-col-reverse  gap-16 align-middle md:flex-row">
         <div className="grid grid-cols-3  gap-10">

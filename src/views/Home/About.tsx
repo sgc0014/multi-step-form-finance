@@ -13,26 +13,17 @@ function About() {
         />
         <div className="w-full  items-center pt-12 ">
           <div>
-            <StyledHeader singleLine title="About us" />
+            <StyledHeader singleLine title="About Us" />
 
             <h1 className="mb-6  text-4xl font-medium text-black">
-              About SAAN NEPAL
+              About US
             </h1>
             <p className=" mb-4 mt-4 text-sm font-normal text-grey">
-              Lorem ipsum dolor sit amet, consectetur adipiscing elit. Utelit
-              tellus, luctus nec ullamcorper mattis. Lorem ipsum dolor sit amet,
-              consectetur adipiscing elit. Utelit tellus, luctus nec ullamcorper
-              mattis.Lorem ipsum dolor sit amet, consectetur adipiscing elit.
-              Utelit tellus, luctus nec ullamcorper mattis.Lorem ipsum dolor sit
-              amet, consectetur adipiscing elit. Utelit tellus, luctus nec
-              ullamcorper mattis.Lorem ipsum dolor sit amet, consectetur
-              adipiscing elit. Utelit tellus, luctus nec ullamcorper mattis.
+            SAAN Nepal is an officially authorized and licensed recruitment agency in Nepal, licensed by the Government of Nepal. Our company specializes in providing exceptional recruitment services for all levels of positions, from entry-level to top-level roles. 
+
             </p>
             <p className=" mb-4 mt-4 text-sm font-normal text-grey">
-              Lorem ipsum dolor sit amet, consectetur adipiscing elit. Utelit
-              tellus, luctus nec ullamcorper mattis.Lorem ipsum dolor sit amet,
-              consectetur adipiscing elit. Utelit tellus, luctus nec ullamcorper
-              mattis.
+            We excel in sourcing competent human resources from Nepal and connecting them with international job markets. Our commitment lies in delivering outstanding recruitment solutions that cater to the needs of both job seekers and employers.
             </p>
 
             <div className="mt-6">

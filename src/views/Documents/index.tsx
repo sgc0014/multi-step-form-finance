@@ -123,10 +123,8 @@ function Documents() {
     <div className="container my-14 flex w-full flex-col text-center">
       <StyledHeader main title={"Document Required"} />
       <p className="mb-8 text-xl font-medium leading-8 text-grey">
-        Cum sociis natoque penatibus et magnis dis parturient montes, nascetur
-        ridiculus mus. Cras justo odio, dapibus ac facilisis in, egestas eget
-        quam. Praesent commodo cursus magna, vel scelerisque nisl consectetur
-        et.
+      To ensure a smooth and efficient recruitment process, we kindly request candidates to provide the following documents
+
       </p>
       <div className="mt-24 w-full">
         <table className="w-full table-auto">

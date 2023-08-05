@@ -10,12 +10,11 @@ function InfoSection() {
         <div className="w-full  items-center pt-12 ">
           <div>
             <h1 className="mb-10   text-[32px] font-medium leading-9 text-black">
-              Lorem ipsum dolor sit amet consectetur.Lorem ipsum dolor sit amet
-              consectetur.
+              We adhere to a comprehensive business code of conduct that guides
+              our operations with integrity, transparency, and accountability.
             </h1>
 
-            <div className="">
-              </div>
+            <div className=""></div>
           </div>
         </div>
         <img
@@ -27,8 +26,5 @@ function InfoSection() {
     </div>
   );
 }
-
-
-
 
 export default InfoSection;

@@ -42,24 +42,29 @@ export default function Navbar({ home = false }) {
       popover: true,
     },
     {
-      name: "Our Strength ",
-      href: "/strength",
+      name: "Services ",
+      href: "/services",
       isIncluded: true,
     },
     {
-      name: "Career",
-      href: "/jobs",
+      name: "Our Clients",
+      href: "/clients",
       isIncluded: true,
     },
 
     {
-      name: "Contact Us",
-      href: "/contact",
+      name: "Careers",
+      href: "/jobs",
       isIncluded: true,
     },
     {
-      name: "News and Events",
+      name: "News and Updates",
       href: "/news",
+      isIncluded: true,
+    },
+    {
+      name: "Contact Us",
+      href: "/contact",
       isIncluded: true,
     },
   ];
@@ -149,7 +154,7 @@ export default function Navbar({ home = false }) {
                       <PopoverTrigger>
                         {" "}
                         <li
-                          className={`text-sm font-medium text-black w-full
+                          className={`w-full text-sm font-medium text-black
                           ${
                             active
                               ? "decoration-accentPrimary  block rounded py-2 pl-3  pr-4  underline underline-offset-8 ease-in lg:bg-transparent lg:p-0"
@@ -164,7 +169,7 @@ export default function Navbar({ home = false }) {
                       <PopoverContent className="w-[40vw]">
                         <div className="min-h-28 flex  py-4">
                           <div className="flex w-[40%] flex-col gap-4 border-r-[1px] border-altGrey3  ">
-                          <Link
+                            <Link
                               href={"/about#who"}
                               className={`text-sm font-medium text-black
                         ${

@@ -23,33 +23,33 @@ function Services() {
       <div className="flex flex-col items-start text-left md:w-1/2  ">
         <StyledHeader main title={"Who Are We?"} />
         <p className="mb-8 text-xl font-medium leading-8 text-grey">
-          Lorem ipsum dolor sit amet consectetur. Nisl fermentum nibh duis
-          habitasse in ut eu. Diam sapien purus viverra mattis mauris.
+        SAAN Nepal is an officially authorized and licensed recruitment agency in Nepal, licensed by the Government of Nepal. Our company specializes in providing exceptional recruitment services for all levels of positions, from entry-level to top-level roles. 
+
         </p>
         <p className="mb-8 text-xl font-medium leading-8 text-grey">
-          Cum sociis natoque penatibus et magnis dis parturient montes, nascetur
-          ridiculus mus. Cras justo odio, dapibus ac facilisis in,
+        We excel in sourcing competent human resources from Nepal and connecting them with international job markets. Our commitment lies in delivering outstanding recruitment solutions that cater to the needs of both job seekers and employers.
+
         </p>
         <div className="grid grid-cols-2 grid-rows-2 gap-6 ">
           <QuickService
             img={"/assets/images/check1.svg"}
             title={"Lorem ipsum"}
-            content={"Nulla vitae elit libero pharetra augue dapibus."}
+            content={"15+ years of success and trust"}
           />
           <QuickService
             img={"/assets/images/check1.svg"}
             title={"Lorem ipsum"}
-            content={"Nulla vitae elit libero pharetra augue dapibus."}
+            content={"Computerized Recruitment Management System"}
           />
           <QuickService
             img={"/assets/images/check1.svg"}
             title={"Lorem ipsum"}
-            content={"Nulla vitae elit libero pharetra augue dapibus."}
+            content={"300+ satisfied clients across the globe"}
           />
           <QuickService
             img={"/assets/images/check1.svg"}
             title={"Lorem ipsum"}
-            content={"Nulla vitae elit libero pharetra augue dapibus."}
+            content={"Excel in connecting employers with top talent in the industry"}
           />
         </div>
       </div>

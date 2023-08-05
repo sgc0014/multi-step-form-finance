@@ -11,8 +11,8 @@ function ServiceSection() {
         Our Services
       </h1>
       <p className="mb-20  text-center text-base leading-8 text-grey">
-        We are a creative company that focuses on <br />
-        establishing long-term relationships with customers
+      We serve as a bridge connecting employees and employers, facilitating the fulfillment of their respective employment needs.
+
       </p>
       <Services />
       <How />
