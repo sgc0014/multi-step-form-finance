@@ -4,7 +4,7 @@ import React from "react";
 
 function About() {
   return (
-    <div className="my-12 pt-1">
+    <div className="my-24 pt-1">
       <div className="xs container flex  w-full flex-col-reverse  gap-16 align-middle md:h-[500px]  md:flex-row">
         <img
           className="w-full object-cover md:w-1/3"

@@ -7,6 +7,12 @@ import {
   PopoverContent,
   PopoverTrigger,
 } from "@/components/ui/popover";
+import {
+  Accordion,
+  AccordionContent,
+  AccordionItem,
+  AccordionTrigger,
+} from "@radix-ui/react-accordion";
 
 export default function Navbar({ home = false }) {
   const router = useRouter();
@@ -65,6 +71,45 @@ export default function Navbar({ home = false }) {
     {
       name: "Contact Us",
       href: "/contact",
+      isIncluded: true,
+    },
+  ];
+
+  const aboutRoutes = [
+    {
+      name: "Who we are",
+      href: "/about#who",
+    },
+    {
+      name: "Message from Chairman",
+      href: "/about#message",
+      isIncluded: true,
+      popover: true,
+    },
+    {
+      name: "Legal Document ",
+      href: "/certificates",
+      isIncluded: true,
+    },
+    {
+      name: "Document required",
+      href: "/documents",
+      isIncluded: true,
+    },
+
+    {
+      name: "Careers",
+      href: "/jobs",
+      isIncluded: true,
+    },
+    {
+      name: "Workforce",
+      href: "/news",
+      isIncluded: true,
+    },
+    {
+      name: "Clients",
+      href: "/clients",
       isIncluded: true,
     },
   ];
@@ -139,8 +184,8 @@ export default function Navbar({ home = false }) {
           </div>
           <div
             className={`${
-              showMenu ? "h-[237px] " : "h-0 "
-            }md:h-auto w-full items-center justify-between overflow-hidden transition-all ease-in lg:order-1 lg:flex lg:w-auto`}
+              showMenu ? "h-[237px] overflow-auto " : "h-0 overflow-hidden "
+            }md:h-auto w-full items-center justify-between  transition-all ease-in lg:order-1 lg:flex lg:w-auto`}
             id="mobile-menu-2"
           >
             <ul className="mt-4 flex flex-col font-medium lg:mt-0 lg:flex-row lg:space-x-8">
@@ -150,11 +195,49 @@ export default function Navbar({ home = false }) {
                   (route.isIncluded && pathname.includes(route.href));
                 return route?.popover ? (
                   <div>
+                    <Accordion
+                      type="single"
+                      collapsible
+                      className="w-full sm:hidden"
+                    >
+                      <AccordionItem value="item-1">
+                        <AccordionTrigger>
+                          <li
+                            className={` w-full text-sm font-medium text-black 
+                          ${
+                            active
+                              ? "decoration-accentPrimary  block rounded py-2 pl-3  pr-4  underline underline-offset-8 ease-in lg:bg-transparent lg:p-0"
+                              : "block border-b border-gray-100 py-2 pl-3  pr-4 lg:border-0 lg:p-0 lg:hover:bg-transparent"
+                          }`}
+                            key={route.name}
+                          >
+                            {route.name}
+                          </li>
+                        </AccordionTrigger>
+                        <AccordionContent>
+                          <ul className="">
+                            {aboutRoutes.map((el) => (
+                              <li
+                                className={` w-full text-sm font-medium text-black 
+                            ${
+                              active
+                                ? "decoration-accentPrimary  block rounded py-2 pl-3  pr-4  underline underline-offset-8 ease-in lg:bg-transparent lg:p-0"
+                                : "block border-b border-gray-100 py-2 pl-3  pr-4 lg:border-0 lg:p-0 lg:hover:bg-transparent"
+                            }`}
+                                key={el.name}
+                              >
+                                {"-"} {el.name}
+                              </li>
+                            ))}
+                          </ul>
+                        </AccordionContent>
+                      </AccordionItem>
+                    </Accordion>
                     <Popover>
-                      <PopoverTrigger>
+                      <PopoverTrigger className="hidden sm:block">
                         {" "}
                         <li
-                          className={`w-full text-sm font-medium text-black
+                          className={` w-full text-sm font-medium text-black 
                           ${
                             active
                               ? "decoration-accentPrimary  block rounded py-2 pl-3  pr-4  underline underline-offset-8 ease-in lg:bg-transparent lg:p-0"
