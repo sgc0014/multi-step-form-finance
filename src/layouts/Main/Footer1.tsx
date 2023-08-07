@@ -32,10 +32,10 @@ const Footer = () => {
               />
             </Link>
             <p className="mt-7 text-sm text-black">
-              Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lorem
-              ipsum dolor sit amet, consectetur adipiscing elit. Lorem ipsum
-              dolor sit amet, consectetur adipiscing elit. Lorem ipsum dolor sit
-              amet,{" "}
+              SAAN Nepal is an officially authorized and licensed recruitment
+              agency in Nepal, licensed by the Government of Nepal. Our company
+              specializes in providing exceptional recruitment services for all
+              levels of positions, from entry-level to top-level roles.
             </p>
           </div>
 

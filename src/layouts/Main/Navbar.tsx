@@ -104,7 +104,7 @@ export default function Navbar({ home = false }) {
     },
     {
       name: "Workforce",
-      href: "/news",
+      href: "/workforce",
       isIncluded: true,
     },
     {
@@ -303,7 +303,7 @@ export default function Navbar({ home = false }) {
                               Document required
                             </Link>
                             <Link
-                              href={"/about#message"}
+                              href={"/workforce"}
                               className={`text-sm font-medium text-black
                         ${
                           active
