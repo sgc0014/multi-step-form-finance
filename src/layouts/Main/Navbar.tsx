@@ -19,7 +19,6 @@ export default function Navbar({ home = false }) {
   const { pathname } = router;
 
   const [showMenu, setShowMenu] = useState<boolean>(false);
-  const [open, setOpen] = useState<boolean>(false);
 
   const togglemenu = () => {
     setShowMenu((prev) => !prev);
@@ -53,8 +52,8 @@ export default function Navbar({ home = false }) {
       isIncluded: true,
     },
     {
-      name: "Our Clients",
-      href: "/clients",
+      name: "Our Strength",
+      href: "/strength",
       isIncluded: true,
     },
 
@@ -113,6 +112,16 @@ export default function Navbar({ home = false }) {
       isIncluded: true,
     },
   ];
+
+  const [open, setOpen] = useState(false);
+
+  const handleMouseEnter = () => {
+    setOpen(true);
+  };
+
+  const handleMouseLeave = () => {
+    setOpen(false);
+  };
 
   return (
     <header className={`fixed top-0 z-10 w-full shadow-lg`}>
@@ -185,7 +194,7 @@ export default function Navbar({ home = false }) {
           <div
             className={`${
               showMenu ? "h-[237px] overflow-auto " : "h-0 overflow-hidden "
-            }md:h-auto w-full items-center justify-between  transition-all ease-in lg:order-1 lg:flex lg:w-auto`}
+            }lg:h-auto md:auto w-full items-center justify-between  transition-all ease-in lg:order-1 lg:flex lg:w-auto`}
             id="mobile-menu-2"
           >
             <ul className="mt-4 flex flex-col font-medium lg:mt-0 lg:flex-row lg:space-x-8">
@@ -233,8 +242,12 @@ export default function Navbar({ home = false }) {
                         </AccordionContent>
                       </AccordionItem>
                     </Accordion>
-                    <Popover>
-                      <PopoverTrigger className="hidden sm:block">
+                    <Popover open={open} onOpenChange={setOpen}>
+                      <PopoverTrigger
+                        onMouseEnter={handleMouseEnter}
+                        onMouseLeave={handleMouseLeave}
+                        className="hidden sm:block"
+                      >
                         {" "}
                         <li
                           className={` w-full text-sm font-medium text-black 
@@ -249,7 +262,11 @@ export default function Navbar({ home = false }) {
                         </li>
                       </PopoverTrigger>
 
-                      <PopoverContent className="w-[40vw]">
+                      <PopoverContent
+                        onMouseEnter={handleMouseEnter}
+                        onMouseLeave={handleMouseLeave}
+                        className="w-[40vw]"
+                      >
                         <div className="min-h-28 flex  py-4">
                           <div className="flex w-[40%] flex-col gap-4 border-r-[1px] border-altGrey3  ">
                             <Link

@@ -20,9 +20,9 @@ function Clients() {
             <StyledHeader className="text-left" title="OUR CLIENTS" />
             <StyledHeader main title="Trusted by over 300+ clients" />
             <p className=" mb-4 mt-4 text-sm font-normal text-grey">
-              We bring solutions to make life easier for our customers.
+              We bring solutions to make life easier for our clients.
             </p>
-            <Link href={"/jobs"}>
+            <Link href={"/clients"}>
               <Button className="p-0" variant={"plain"}>
                 View All{"->"}
               </Button>
@@ -84,10 +84,8 @@ function Clients() {
                 <div className="flex justify-between">
                   <img src={"/assets/images/landing/clients/1.png"} />
                   <img src={"/assets/images/landing/clients/2.png"} />
-                 
                 </div>
                 <div className=" mt-5 flex justify-between">
-                 
                   <img src={"/assets/images/landing/clients/3.png"} />
                   <img src={"/assets/images/landing/clients/4.png"} />
                 </div>

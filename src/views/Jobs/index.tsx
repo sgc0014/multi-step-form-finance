@@ -3,11 +3,11 @@ import NewsCard from "./NewsCard";
 function index() {
   return (
     <div>
-      <h1 className="mt-16 mb-20 text-center text-[40px] text-black">
-        Latest Jobs
+      <h1 className="mb-20 mt-16 text-center text-[40px] text-black">
+        Available Jobs
       </h1>
       <div className="xs container mt-6 flex  w-full flex-col-reverse  gap-16 align-middle md:flex-row">
-        <div className="grid grid-cols-3  gap-10">
+        <div className="grid w-full gap-10 sm:grid-cols-2  sm:justify-between md:grid-cols-3">
           <NewsCard />
           <NewsCard />
           <NewsCard />

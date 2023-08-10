@@ -20,9 +20,9 @@ function Clients() {
             <StyledHeader className="text-left" title="OUR CLIENTS" />
             <StyledHeader main title="Trusted by over 300+ clients" />
             <p className=" mb-4 mt-4 text-sm font-normal text-grey">
-              We bring solutions to make life easier for our customers.
+              We bring solutions to make life easier for our clients.
             </p>
-            <Link href={"/jobs"}>
+            <Link href={"/clients"}>
               <Button className="p-0" variant={"plain"}>
                 View All{"->"}
               </Button>

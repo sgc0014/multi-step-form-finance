@@ -29,7 +29,7 @@ function Career() {
           </Link>
         </div>
 
-        <div className="mt-16 hidden grid-cols-1 gap-9 sm:grid-cols-2 md:grid lg:grid-cols-3">
+        <div className="mt-4 hidden grid-cols-1 gap-9 sm:grid-cols-2 md:grid lg:grid-cols-3">
           <NewsCard />
           <NewsCard />
           <NewsCard />

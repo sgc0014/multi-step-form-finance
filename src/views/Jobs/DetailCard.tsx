@@ -25,29 +25,29 @@ function DetailCard() {
         </div>
         <div className="flex items-end justify-between">
           <div className="max-w-sm">
-            <div className="grid grid-cols-2 gap-44">
-              <p className="text-sm">Company</p>
-              <p className="text-sm">N/A</p>
+            <div className="mb-4 grid grid-cols-2 gap-44">
+              <p className="text-sm font-bold">Company</p>
+              <p className="text-sm font-bold">N/A</p>
             </div>
-            <div className="grid grid-cols-2 gap-44">
-              <p className="text-sm">Category</p>
-              <p className="text-sm">N/A</p>
+            <div className="mb-4 grid grid-cols-2 gap-44">
+              <p className="text-sm font-bold">Category</p>
+              <p className="text-sm font-bold">N/A</p>
             </div>
-            <div className="grid grid-cols-2 gap-44">
-              <p className="text-sm">Min. Qualification</p>
-              <p className="text-sm">N/A</p>
+            <div className="mb-4 grid grid-cols-2 gap-44">
+              <p className="text-sm font-bold">Min. Qualification</p>
+              <p className="text-sm font-bold">N/A</p>
             </div>
-            <div className="grid grid-cols-2 gap-44">
-              <p className="text-sm">Salary</p>
-              <p className="text-sm">N/A</p>
+            <div className="mb-4 grid grid-cols-2 gap-44">
+              <p className="text-sm font-bold">Salary</p>
+              <p className="text-sm font-bold">N/A</p>
             </div>
-            <div className="grid grid-cols-2 gap-44">
-              <p className="text-sm">Place</p>
-              <p className="text-sm">N/A</p>
+            <div className="mb-4 grid grid-cols-2 gap-44">
+              <p className="text-sm font-bold">Place</p>
+              <p className="text-sm font-bold">N/A</p>
             </div>
-            <div className="grid grid-cols-2 gap-44">
-              <p className="text-sm">Required Number</p>
-              <p className="text-sm">N/A</p>
+            <div className="mb-4 grid grid-cols-2 gap-44">
+              <p className="text-sm font-bold">Required Number</p>
+              <p className="text-sm font-bold">N/A</p>
             </div>
           </div>
           <div>

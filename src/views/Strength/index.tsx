@@ -3,15 +3,19 @@ import { Card, CardContent, CardHeader } from "@/components/ui/card";
 function index() {
   return (
     <div>
-      <h1 className="mb-4 mt-32 text-center text-[48px] font-bold text-black">
-        Our Strength
-      </h1>
-      <p className="mb-20  text-center text-base leading-8 text-grey">
-        We harness the power of expertise to provide unparalleled solutions that
-        drive success. With a team of highly skilled professionals, we deliver
-        tailored services that meet the unique needs of our clients, ensuring
-        their goals are achieved with utmost precision and efficiency.
-      </p>
+      <div className="container">
+        <h1 className="mb-4 mt-32 text-center text-2xl font-bold text-black md:text-[48px]">
+          Our Strength
+        </h1>
+        <p className="mb-20 text-center text-base  leading-8 text-grey md:mx-auto md:w-[74%]">
+          We harness the power of expertise to provide unparalleled solutions
+          that drive success. With a team of highly skilled professionals, we
+          deliver tailored services that meet the unique needs of our clients,
+          ensuring their goals are achieved with utmost precision and
+          efficiency.
+        </p>
+      </div>
+
       <div className="xs container mt-6 flex  w-full flex-col-reverse  gap-16 align-middle md:flex-row">
         <div className="mx-auto  grid grid-rows-3 gap-10">
           <CustomCard
@@ -52,29 +56,25 @@ function index() {
   );
 }
 
-export const CustomCard = ({ reverse = false, title="", content="" }) => {
+export const CustomCard = ({ reverse = false, title = "", content = "" }) => {
   return (
     <div
-      className={`flex h-[617px] items-center ${
-        reverse ? "flex-row-reverse" : "flex-row"
+      className={`flex items-center md:h-[617px] md:pl-[11%] ${
+        reverse ? "md:flex-row-reverse" : "md:flex-row"
       }`}
-      style={{
-        paddingLeft: reverse ? "11%" : "11%",
-      }}
     >
       <img
-        className="rounded-sm"
+        className="hidden rounded-sm md:block"
         src={"/assets/images/landing/str1.png"}
         alt="img"
       />
       <div
-        className="h-[50%] w-[572px]"
-        style={{
-          transform: reverse ? "translateX(27%)" : "translateX(-27%)",
-        }}
+        className={`md:h-[50%] md:w-[572px] ${
+          reverse ? "md:translate-x-[27%]" : "md:translate-x-[-27%]"
+        }`}
       >
         <Card>
-          <CardHeader>{title}</CardHeader>
+          <CardHeader className="text-4xl font-bold">{title}</CardHeader>
           <CardContent>{content}</CardContent>
         </Card>
       </div>

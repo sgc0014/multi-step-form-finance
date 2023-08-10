@@ -1,5 +1,6 @@
 import StyledHeader from "@/components/StyledHeader";
 import { Button } from "@/components/ui/button";
+import Link from "next/link";
 import React from "react";
 
 function About() {
@@ -30,13 +31,15 @@ function About() {
             </p>
 
             <div className="mt-6">
-              <Button
-                className="w-36 rounded-full"
-                variant={"accentDefault"}
-                size={"default"}
-              >
-                Learn More
-              </Button>
+              <Link href="/about">
+                <Button
+                  className="w-36 rounded-full"
+                  variant={"accentDefault"}
+                  size={"default"}
+                >
+                  Learn More
+                </Button>
+              </Link>
             </div>
           </div>
         </div>

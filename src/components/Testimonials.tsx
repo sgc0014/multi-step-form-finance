@@ -15,23 +15,27 @@ function Testimonials() {
   return (
     <div className="my-24 md:my-32">
       <div className="xs container md:hidden">
-        <h1 className="mb-2  text-accent md:text-base">Testimonials</h1>
+        <h1 className="mb-2 font-medium text-accent md:text-base">
+          Testimonials
+        </h1>
         <h2 className="mb-6 text-2xl font-medium text-black md:text-4xl">
           They Are Awesome!
         </h2>
       </div>
-      <div className="xs container flex w-full flex-col-reverse justify-between gap-8 md:gap-16 align-middle  md:flex-row lg:h-[500px]">
+      <div className="xs container flex w-full flex-col-reverse justify-between gap-8 align-middle md:flex-row  md:gap-16 lg:h-[500px]">
         <div className="w-full items-center  md:w-1/2 md:pt-12 ">
           <div>
             <div className="hidden md:block">
-              <h1 className="mb-6  text-accent md:text-base">Testimonials</h1>
+              <h1 className="mb-6  font-medium text-accent md:text-base">
+                Testimonials
+              </h1>
               <h2 className="mb-6 text-2xl font-medium text-black md:text-4xl">
                 They Are Awesome!
               </h2>
             </div>
             <Slider {...settings}>
               <div>
-                <p className=" mb-4 md:mt-4 text-sm font-normal text-grey">
+                <p className=" mb-4 text-sm font-normal text-grey md:mt-4">
                   We would like to express our utmost satisfaction in
                   collaborating with your esteemed team at SAAN Nepal. The
                   exceptional professionalism exhibited by your team has
@@ -45,7 +49,7 @@ function Testimonials() {
                   your outstanding contributions!
                 </p>
 
-                <div className="flex items-center gap-4 mb-4">
+                <div className="mb-4 flex items-center gap-4">
                   <div className="h-[3px] w-[31px] bg-accent" />
                   <p className="text-xl font-medium text-accent md:text-3xl">
                     (Client A)
@@ -88,7 +92,7 @@ function Testimonials() {
                   trustworthy collaboration in the future.
                 </p>
 
-                <div className="flex items-center gap-4 mb-4">
+                <div className="mb-4 flex items-center gap-4">
                   <div className="h-[3px] w-[31px] bg-accent" />
                   <p className="text-xl font-medium text-accent md:text-3xl">
                     (Client C)
