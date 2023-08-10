@@ -3,7 +3,7 @@ import React from "react";
 
 function How() {
   return (
-    <div className="container my-14 w-full py-24 ">
+    <div className="container my-24 w-full  ">
       <StyledHeader main title={"How We Do It?"} />
 
       <p className="mb-8 text-xl font-medium leading-8 text-grey">
@@ -12,7 +12,7 @@ function How() {
         consistently deliver exceptional results for our clients, setting the
         stage for their achievement and our own growth.
       </p>
-      <div className="grid grid-cols-4">
+      <div className="grid gap-12 md:grid-cols-4 md:gap-0">
         <Stepper
           count={"01"}
           title={"Right person"}
@@ -59,13 +59,16 @@ export const Stepper = ({
   last?: boolean;
 }) => {
   return (
-    <div>
+    <div className="relative">
       <div className="flex items-center">
         <div className=" flex h-[60px] w-[60px] min-w-[60px] items-center justify-center rounded-full bg-lightBlue text-[22px] font-bold text-accent">
           {count}
         </div>
         {!last && (
           <div className=" hidden h-[1px] w-full border border-[#A4AEC633] md:block"></div>
+        )}
+        {!last && (
+          <div className="absolute bottom-[-25px] left-2 h-[1px] w-[10%] rotate-90 border border-[#A4AEC633] sm:hidden"></div>
         )}
       </div>
       <div className="mt-5 text-[19px] font-bold text-altBlack ">{title}</div>

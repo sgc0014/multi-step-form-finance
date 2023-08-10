@@ -7,7 +7,7 @@ import Services from "./Services";
 function index() {
   return (
     <div>
-      <div className="xs container flex w-full  flex-col   gap-16 align-middle">
+      <div className=" flex w-full  flex-col  gap-5 align-middle md:gap-16">
         <About />
         <Message />
         <Certificate />

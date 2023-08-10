@@ -10,21 +10,29 @@ import { cn } from "@/lib/utils";
 
 function InfoSection() {
   return (
-    <div className="my-12 pt-1">
-      <div className="xs container flex  w-full flex-col-reverse  gap-16 align-middle   md:flex-row">
+    <div className="my-2 md:my-12 md:pt-1">
+      <div className="xs container flex  w-full flex-col-reverse  gap-3 align-middle md:flex-row   md:gap-16">
         <div className="w-full  items-center pt-12 ">
           <div>
-            <h1 className="mb-10   text-[32px] font-medium leading-9 text-black">
+            <h1 className="mb-10 text-2xl  font-medium leading-9 text-black md:text-[32px]">
               We adhere to a comprehensive business code of conduct that guides
               our operations with integrity, transparency, and accountability.
             </h1>
+            <img
+              className="h-[300px] w-full sm:h-[308px] md:hidden md:w-1/3 md:object-cover"
+              src={"/assets/images/about/code.svg"}
+              alt={"hero"}
+            />
 
             <div className="pl-4">
               <Accordion type="single" collapsible className="w-full ">
                 <AccordionItem value="item-1">
                   <AccordionTrigger>
-                    <li className={`w-full text-2xl font-medium text-accent`}>
-                      Code of Conduct
+                    <li
+                      className={`flex w-full list-none items-center gap-2 text-xl font-medium text-accent`}
+                    >
+                      <img src={"/assets/images/arrowUp.svg"} alt="arrow" />
+                      <span>Code of Conduct</span>
                     </li>
                   </AccordionTrigger>
                   <AccordionContent className=" pl-12 pt-2">
@@ -61,8 +69,11 @@ function InfoSection() {
               <Accordion type="single" collapsible className="mt-5 w-full">
                 <AccordionItem value="item-1">
                   <AccordionTrigger>
-                    <li className={`w-full text-2xl font-medium text-accent`}>
-                      Anti-Human Trafficking Policy
+                    <li
+                      className={`flex w-full list-none items-center gap-2 text-xl font-medium text-accent`}
+                    >
+                      <img src={"/assets/images/arrowUp.svg"} alt="arrow" />
+                      <span> Anti-Human Trafficking Policy</span>
                     </li>
                   </AccordionTrigger>
                   <AccordionContent className=" pl-8 pt-2">
@@ -78,8 +89,11 @@ function InfoSection() {
               <Accordion type="single" collapsible className="mt-5 w-full">
                 <AccordionItem value="item-1">
                   <AccordionTrigger>
-                    <li className={`w-full text-2xl font-medium text-accent`}>
-                      Recruitment Process
+                    <li
+                      className={`flex w-full list-none items-center gap-2 text-xl font-medium text-accent`}
+                    >
+                      <img src={"/assets/images/arrowUp.svg"} alt="arrow" />
+                      <span> Recruitment Process</span>
                     </li>
                   </AccordionTrigger>
                   <AccordionContent className=" pl-8 pt-2">
@@ -157,8 +171,11 @@ function InfoSection() {
               <Accordion type="single" collapsible className="mt-5 w-full">
                 <AccordionItem value="item-1">
                   <AccordionTrigger>
-                    <li className={`w-full text-2xl font-medium text-accent`}>
-                      Transparency
+                    <li
+                      className={`flex w-full list-none items-center gap-2 text-xl font-medium text-accent`}
+                    >
+                      <img src={"/assets/images/arrowUp.svg"} alt="arrow" />
+                      <span> Transparency</span>
                     </li>
                   </AccordionTrigger>
                   <AccordionContent className=" pl-8 pt-2">
@@ -178,8 +195,8 @@ function InfoSection() {
           </div>
         </div>
         <img
-          className="h-[300px] w-full object-cover sm:h-[500px] md:w-1/3"
-          src={"/assets/images/presi.png"}
+          className=" hidden h-[300px] w-full sm:h-[308px] md:block md:w-1/3 md:object-cover"
+          src={"/assets/images/about/code.svg"}
           alt={"hero"}
         />
       </div>
