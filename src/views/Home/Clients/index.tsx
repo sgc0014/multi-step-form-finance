@@ -13,7 +13,7 @@ function Clients() {
     slidesToScroll: 1,
   };
   return (
-    <div className="my-32">
+    <div className=" my-24 md:my-32">
       <div className="xs container flex  w-full flex-col justify-between  gap-16 align-middle md:flex-row ">
         <div className="w-full items-center   md:w-[39%] ">
           <div>
@@ -29,7 +29,7 @@ function Clients() {
             </Link>
           </div>
         </div>
-        <div className="relative  w-full md:w-[70%]">
+        <div className="relative hidden w-full md:block md:w-[70%]">
           <Slider {...settings}>
             <div>
               <div>
@@ -58,6 +58,36 @@ function Clients() {
                 <div className=" mt-5 flex justify-between">
                   <img src={"/assets/images/landing/clients/1.png"} />
                   <img src={"/assets/images/landing/clients/2.png"} />
+                  <img src={"/assets/images/landing/clients/3.png"} />
+                  <img src={"/assets/images/landing/clients/4.png"} />
+                </div>
+              </div>
+            </div>
+          </Slider>
+        </div>
+        <div className="relative w-full  md:hidden md:w-[70%]">
+          <Slider {...settings}>
+            <div>
+              <div>
+                <div className="flex justify-between">
+                  <img src={"/assets/images/landing/clients/1.png"} />
+                  <img src={"/assets/images/landing/clients/2.png"} />
+                </div>
+                <div className=" mt-5 flex justify-between">
+                  <img src={"/assets/images/landing/clients/3.png"} />
+                  <img src={"/assets/images/landing/clients/4.png"} />
+                </div>
+              </div>
+            </div>
+            <div>
+              <div>
+                <div className="flex justify-between">
+                  <img src={"/assets/images/landing/clients/1.png"} />
+                  <img src={"/assets/images/landing/clients/2.png"} />
+                 
+                </div>
+                <div className=" mt-5 flex justify-between">
+                 
                   <img src={"/assets/images/landing/clients/3.png"} />
                   <img src={"/assets/images/landing/clients/4.png"} />
                 </div>

@@ -7,11 +7,15 @@ function NewsCard() {
     <Link href={"/jobs/1"}>
       <Card>
         <CardContent className="p-0">
-          <img src={"/assets/images/job.png"} alt={"job"} />
+          <img
+            className="max-h-[192px] w-full  object-cover md:max-h-max"
+            src={"/assets/images/job.png"}
+            alt={"job"}
+          />
         </CardContent>
 
         <CardHeader>
-          <p className="pb-3 text-left text-[12px] text-orange">
+          <p className="md:pb-3 text-left text-[12px] text-orange">
             19th May 2023 - 20th May 2023
           </p>
           <h3 className="text-left text-[14px] font-medium text-grey ">
