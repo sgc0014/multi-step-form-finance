@@ -120,14 +120,16 @@ function Documents() {
     },
   ];
   return (
-    <div className="container my-14 flex w-full flex-col text-center">
-      <StyledHeader main title={"Document Required"} />
-      <p className="mb-8 text-xl font-medium leading-8 text-grey">
-      To ensure a smooth and efficient recruitment process, we kindly request candidates to provide the following documents
-
-      </p>
-      <div className="mt-24 w-full">
-        <table className="w-full table-auto">
+    <div>
+      <div className="container my-14 flex w-full flex-col text-center">
+        <StyledHeader main title={"Document Required"} />
+        <p className="mb-8 text-xl font-medium leading-8 text-grey">
+          To ensure a smooth and efficient recruitment process, we kindly
+          request candidates to provide the following documents
+        </p>
+      </div>
+      <div className="mt-24 w-full overflow-auto md:container">
+        <table className="w-full table-auto border-separate border-spacing-x-5 overflow-x-scroll md:border-collapse	 ">
           <thead>
             <tr>
               {header.map((el) => (
@@ -140,33 +142,33 @@ function Documents() {
           <tbody>
             {data.map((el) => (
               <tr className="pt-4" key={el.country}>
-                <td className="border-b-2 border-t-2 border-altGrey2 pb-2 pt-2   ">
+                <td className="pb-2 pt-2 md:border-b-2 md:border-t-2 md:border-altGrey2   ">
                   <div className="flex items-center gap-4">
                     <img src={el?.img} />
                     <p className="text-xl text-altBlack1"> {el?.country}</p>
                   </div>
                 </td>
-                <td className=" border-b-2 border-t-2 border-altGrey2 pb-2 pt-2 ">
+                <td className=" pb-2 pt-2 md:border-b-2 md:border-t-2 md:border-altGrey2 ">
                   <div className="flex items-center justify-center gap-4">
                     {el?.demand && <img src={"/assets/images/check.svg"} />}
                   </div>
                 </td>
-                <td className=" ob-p border-b-2 border-t-2 border-altGrey2 pt-2 ">
+                <td className=" ob-p pt-2 md:border-b-2 md:border-t-2 md:border-altGrey2 ">
                   <div className="flex items-center justify-center gap-4">
                     {el?.employee && <img src={"/assets/images/check.svg"} />}
                   </div>
                 </td>
-                <td className=" border-b-2 border-t-2 border-altGrey2 pb-2 pt-2 ">
+                <td className=" pb-2 pt-2 md:border-b-2 md:border-t-2 md:border-altGrey2 ">
                   <div className="flex items-center justify-center gap-4">
                     {el?.power && <img src={"/assets/images/check.svg"} />}
                   </div>
                 </td>
-                <td className=" border-b-2 border-t-2 border-altGrey2 pb-2 pt-2 ">
+                <td className=" pb-2 pt-2 md:border-b-2 md:border-t-2 md:border-altGrey2 ">
                   <div className="flex items-center justify-center gap-4">
                     {el?.agreement && <img src={"/assets/images/check.svg"} />}
                   </div>
                 </td>
-                <td className=" ob-p border-b-2 border-t-2 border-altGrey2 pt-2 ">
+                <td className=" ob-p pt-2 md:border-b-2 md:border-t-2 md:border-altGrey2 ">
                   <div className="flex items-center justify-center gap-4">
                     {el?.guarantee && <img src={"/assets/images/check.svg"} />}
                   </div>

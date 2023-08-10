@@ -2,6 +2,7 @@
 import Row from "@/components/Row";
 import { Card } from "@/components/ui/card";
 import Testimonials from "@/components/Testimonials";
+import Clients from "@/components/Clients";
 
 function index() {
   return (
@@ -40,7 +41,7 @@ function index() {
           />
         </div>
         <div className="mt-20  ">
-          <Testimonials />
+          <Clients />
         </div>
       </div>
     </div>

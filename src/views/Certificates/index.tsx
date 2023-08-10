@@ -21,7 +21,7 @@ function index({ data }: any) {
             Legal Documents
           </h2>
           <div className="xs container mt-6 flex  w-full flex-col-reverse  gap-16 align-middle md:flex-row">
-            <div className="grid grid-cols-3  gap-10">
+            <div className="grid md:grid-cols-3  gap-10">
               {legal &&
                 legal?.map((item: any) => (
                   <NewsCard key={item?.id} item={item} />
@@ -35,7 +35,7 @@ function index({ data }: any) {
           Certificates
         </h2>
         <div className="xs container mt-6 flex  w-full flex-col-reverse  gap-16 align-middle md:flex-row">
-          <div className="grid grid-cols-3  gap-10">
+          <div className="grid md:grid-cols-3  gap-10">
             {certs &&
               certs?.map((item: any) => (
                 <NewsCard key={item?.id} item={item} />
@@ -48,7 +48,7 @@ function index({ data }: any) {
           Letter of Appreciations
         </h2>
         <div className="xs container mt-6 flex  w-full flex-col-reverse  gap-16 align-middle md:flex-row">
-          <div className="grid grid-cols-3  gap-10">
+          <div className="grid md:grid-cols-3  gap-10">
             {letter &&
               letter?.map((item: any) => (
                 <NewsCard key={item?.id} item={item} />

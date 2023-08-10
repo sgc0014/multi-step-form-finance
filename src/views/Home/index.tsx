@@ -1,7 +1,6 @@
 import About from "./About";
 import Blogs from "./Blogs";
 import Career from "./Career";
-import Clients from "./Clients";
 import DetailedAbout from "./DetailedAbout";
 import Enquiry from "./Enquiry";
 import Hero from "./Hero";
@@ -10,6 +9,7 @@ import Products from "./Products";
 import Projects from "./Projects";
 import Services from "../../components/Services";
 import Testimonials from "@/components/Testimonials";
+import Clients from "@/components/Clients";
 
 function index() {
   return (
@@ -19,7 +19,9 @@ function index() {
       <Services />
       {/* <DetailedAbout /> */}
       {/* <Info /> */}
-      <Clients />
+      <div className="container">
+        <Clients />
+      </div>
       <Career />
       <Testimonials />
       <Enquiry />
