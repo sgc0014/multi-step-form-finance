@@ -24,12 +24,12 @@ function InfoSection() {
               alt={"hero"}
             />
 
-            <div className="pl-4">
+            <div className="">
               <Accordion type="single" collapsible className="w-full ">
                 <AccordionItem value="item-1">
                   <AccordionTrigger>
                     <li
-                      className={`flex w-full list-none items-center gap-2 text-xl font-medium text-accent`}
+                      className={`flex w-full list-none items-center  text-xl font-medium text-accent`}
                     >
                       <img src={"/assets/images/arrowUp.svg"} alt="arrow" />
                       <span>Code of Conduct</span>
@@ -70,7 +70,7 @@ function InfoSection() {
                 <AccordionItem value="item-1">
                   <AccordionTrigger>
                     <li
-                      className={`flex w-full list-none items-center gap-2 text-xl font-medium text-accent`}
+                      className={`flex w-full list-none items-center  text-xl font-medium text-accent`}
                     >
                       <img src={"/assets/images/arrowUp.svg"} alt="arrow" />
                       <span> Anti-Human Trafficking Policy</span>
@@ -90,7 +90,7 @@ function InfoSection() {
                 <AccordionItem value="item-1">
                   <AccordionTrigger>
                     <li
-                      className={`flex w-full list-none items-center gap-2 text-xl font-medium text-accent`}
+                      className={`flex w-full list-none items-center  text-xl font-medium text-accent`}
                     >
                       <img src={"/assets/images/arrowUp.svg"} alt="arrow" />
                       <span> Recruitment Process</span>
@@ -172,7 +172,7 @@ function InfoSection() {
                 <AccordionItem value="item-1">
                   <AccordionTrigger>
                     <li
-                      className={`flex w-full list-none items-center gap-2 text-xl font-medium text-accent`}
+                      className={`flex w-full list-none items-center  text-xl font-medium text-accent`}
                     >
                       <img src={"/assets/images/arrowUp.svg"} alt="arrow" />
                       <span> Transparency</span>

@@ -29,7 +29,7 @@ function Services() {
             <div className="flex mb-9">
               <img
                 src="/assets/images/about/2.png"
-                className="relative z-10 h-[147px] w-[100%] translate-x-[2%] translate-y-[35%] rounded-[8px] object-cover"
+                className="relative z-[1] h-[147px] w-[100%] translate-x-[2%] translate-y-[35%] rounded-[8px] object-cover"
               />
               <img
                 src="/assets/images/about/1.png"
