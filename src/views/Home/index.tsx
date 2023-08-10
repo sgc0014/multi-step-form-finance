@@ -9,7 +9,7 @@ import Info from "./Info";
 import Products from "./Products";
 import Projects from "./Projects";
 import Services from "../../components/Services";
-import Testimonials from "./Testimonials";
+import Testimonials from "@/components/Testimonials";
 
 function index() {
   return (

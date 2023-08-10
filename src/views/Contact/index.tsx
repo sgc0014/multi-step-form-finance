@@ -3,62 +3,99 @@ import EnquiryForm from "@/components/EnquiryForm";
 
 function Contact() {
   return (
-    <div className="my-32">
+    <div className="pt-5 md:pt-16">
       <div className="xs container mx-auto text-center">
-        <div className="xs container flex w-full flex-col  justify-between text-left md:h-[500px]  md:flex-row">
+        <div className="xs  flex w-full flex-col justify-between  text-left md:h-[500px] md:flex-row  md:gap-16">
           <div className=" text-left md:w-1/2">
-            <StyledHeader className="leading-[5px]" title="Contact us" />
+            <StyledHeader title="Contact us" />
             <StyledHeader
-              className="text-left font-normal"
+              className="text-left font-normal md:w-[68%]"
               main
-              title="Stay connected with us for any reason"
+              title={<span>Stay connected with us for any reason</span>}
             />
-            <p className=" mb-4 text-left text-sm font-normal text-grey">
+            <p className=" mb-4 mt-4 text-left text-sm font-normal text-grey md:mt-0 md:w-[78%]">
               We are delighted to engage in a comprehensive discussion about the
               requirements of your organization. If you require any additional
               information, please feel free to contact us at your convenience or
               fill the form and we will give you a call.
             </p>
-            <div className="pt-5 md:pl-11 md:pt-12">
-              <div className="flex  items-center gap-4 md:gap-7">
-                <img src={"/assets/images/landing/whatsapp.svg"} />
-                <p className="text-left text-xl text-black md:text-center md:text-xl">
-                  +977 01-1234567
-                </p>
+            <div className="mt-8 hidden flex-col flex-wrap items-center  justify-between gap-8 md:flex md:flex-row md:gap-0">
+              <div className="">
+                <div className="flex flex-col  items-center gap-4 md:gap-7">
+                  <img src={"/assets/images/landing/whatsapp.svg"} />
+                  <p className="text-left  text-black md:text-center ">
+                    +977 01-1234567
+                  </p>
+                </div>
               </div>
-            </div>
-            <div className="pt-5 md:pl-11 md:pt-12">
-              <div className="flex  items-center gap-4 md:gap-7">
-                <img src={"/assets/images/landing/mail.svg"} />
-                <p className="text-left text-xl text-black md:text-center md:text-xl">
-                  info@saannepal.com
-                </p>
+              <div className="">
+                <div className="flex   flex-col items-center gap-4 md:gap-7">
+                  <img src={"/assets/images/landing/mail.svg"} />
+                  <p className="text-left  text-black md:text-center ">
+                    info@saannepal.com
+                  </p>
+                </div>
               </div>
-            </div>
-            <div className="pt-5 md:pl-11 md:pt-12">
-              <div className="flex  items-center gap-4 md:gap-7">
-                <img src={"/assets/images/landing/location.svg"} />
-                <p className="text-left text-xl text-black md:text-center md:text-xl">
-                  Battisputali, Kathmandu, Nepal
-                </p>
+              <div className="">
+                <div className="flex w-full flex-col   items-center gap-4 text-center md:gap-7">
+                  <img src={"/assets/images/landing/location.svg"} />
+                  <p className="text-left  text-black md:text-center ">
+                    Battisputali, Kathmandu, Nepal
+                  </p>
+                </div>
               </div>
             </div>
           </div>
           <div className=" md:w-1/2">
             <EnquiryForm />
+            <div className="mt-14 flex flex-col flex-wrap items-center  justify-between gap-8 md:hidden md:flex-row md:gap-0">
+              <div className="">
+                <div className="flex flex-col  items-center gap-4 md:gap-7">
+                  <img src={"/assets/images/landing/whatsapp.svg"} />
+                  <p className="text-left  text-black md:text-center ">
+                    +977 01-1234567
+                  </p>
+                </div>
+              </div>
+              <div className="">
+                <div className="flex   flex-col items-center gap-4 md:gap-7">
+                  <img src={"/assets/images/landing/mail.svg"} />
+                  <p className="text-left  text-black md:text-center ">
+                    info@saannepal.com
+                  </p>
+                </div>
+              </div>
+              <div className="">
+                <div className="flex w-full flex-col   items-center gap-4 text-center md:gap-7">
+                  <img src={"/assets/images/landing/location.svg"} />
+                  <p className="text-left  text-black md:text-center ">
+                    Battisputali, Kathmandu, Nepal
+                  </p>
+                </div>
+              </div>
+            </div>
           </div>
         </div>
-        <div className="w-full">
-          <iframe
-            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3534.826138913839!2d85.57834087629372!3d27.62990082890158!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39eb084846d2c98f%3A0xe2e4f867c495d31a!2sDhulikhel%20Mountain%20Resort!5e0!3m2!1sen!2snp!4v1682228892313!5m2!1sen!2snp"
-            height="450"
-            className="w-full  md:w-[550px] lg:w-[900px]"
-            style={{
-              border: 0,
-            }}
-            loading="lazy"
-          ></iframe>
-        </div>
+      </div>
+      <div className="w-full">
+        <iframe
+          src="https://maps.google.com/maps?q=saan nepal&t=&z=10&ie=UTF8&iwloc=&output=embed"
+          height="582"
+          className="hidden w-full md:block  "
+          style={{
+            border: 0,
+          }}
+          loading="lazy"
+        ></iframe>
+        <iframe
+          src="https://maps.google.com/maps?q=saan nepal&t=&z=10&ie=UTF8&iwloc=&output=embed"
+          height="254"
+          className="mt-10 w-full md:hidden  "
+          style={{
+            border: 0,
+          }}
+          loading="lazy"
+        ></iframe>
       </div>
     </div>
   );

@@ -39,7 +39,7 @@ function EnquiryForm() {
                 {...register("name")}
                 id="name"
                 defaultValue=""
-                className="col-span-2 h-14"
+                className="col-span-2 h-14 shadow-[0px_1px_10px_0px_#00000029]"
                 placeholder="Your Name"
               />
             </div>
@@ -49,7 +49,7 @@ function EnquiryForm() {
                 {...register("email")}
                 id="email"
                 defaultValue=""
-                className="col-span-2 h-14"
+                className="col-span-2 h-14 shadow-[0px_1px_10px_0px_#00000029]"
                 placeholder="Your E-mail"
               />
             </div>
@@ -62,7 +62,7 @@ function EnquiryForm() {
                   placeholder="Subject"
                   defaultValue=""
                   type="string"
-                  className="col-span-2  h-14"
+                  className="col-span-2 h-14  shadow-[0px_1px_10px_0px_#00000029]"
                 />
               </div>
             </div>

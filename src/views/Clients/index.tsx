@@ -1,6 +1,7 @@
 /* eslint-disable react/no-unescaped-entities */
 import Row from "@/components/Row";
 import { Card } from "@/components/ui/card";
+import Testimonials from "@/components/Testimonials";
 
 function index() {
   return (
@@ -15,7 +16,7 @@ function index() {
                 Network and Specialized Expertise Delivering Top Talent to
                 Varied Industries.
                 <br />
-                <span className="pt-6 block">
+                <span className="block pt-6">
                   SAAN Nepal has established a robust and expansive network of
                   international clients, spanning various industries, including
                   construction, hospitality, manufacturing, production,
@@ -38,25 +39,8 @@ function index() {
             imgUrl={"/assets/images/client.png"}
           />
         </div>
-        <div className="mb-20 mt-20 flex items-center justify-around ">
-          <Card className="flex h-32 w-52 items-center justify-center p-6 text-center">
-            <img src="/assets/images/client1.png" className=" object-cover" />
-          </Card>
-          <Card className="flex h-32  w-52 items-center justify-center p-6 text-center">
-            <img src="/assets/images/client2.png" className=" object-cover" />
-          </Card>
-          <Card className="flex h-32 w-52 items-center justify-center p-6 text-center">
-            <img src="/assets/images/client1.png" className=" object-cover" />
-          </Card>
-          <Card className="flex h-32  w-52 items-center justify-center p-6 text-center">
-            <img src="/assets/images/client2.png" className=" object-cover" />
-          </Card>
-          <Card className="flex h-32 w-52 items-center justify-center p-6 text-center">
-            <img src="/assets/images/client1.png" className=" object-cover" />
-          </Card>
-          <Card className="flex h-32  w-52 items-center justify-center p-6 text-center">
-            <img src="/assets/images/client2.png" className=" object-cover" />
-          </Card>
+        <div className="mt-20  ">
+          <Testimonials />
         </div>
       </div>
     </div>
