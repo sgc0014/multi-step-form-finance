@@ -17,16 +17,20 @@ import {
  * It's important to always explicitly say which fields you want to return in order to not leak extra information
  * @see https://github.com/prisma/prisma/issues/9353
  */
-const defaultDocumentssSelect = Prisma.validator<Prisma.DocumentsSelect>()({
+const defaultCareersSelect = Prisma.validator<Prisma.CareerSelect>()({
   id: true,
-  title: true,
+  company: true,
+  category: true,
   imgUrl: true,
-  type: true,
+  qualification: true,
+  salary: true,
+  place: true,
+  noOfOpening: true,
   createdAt: true,
   updatedAt: true,
 });
 
-export const documentsRouter = createTRPCRouter({
+export const careerRouter = createTRPCRouter({
   list: publicProcedure
     .input(
       z.object({
@@ -43,8 +47,8 @@ export const documentsRouter = createTRPCRouter({
       const limit = input.limit ?? 50;
       const offset = input.offset ?? 0;
 
-      const items = await ctx.prisma.documents.findMany({
-        select: defaultDocumentssSelect,
+      const items = await ctx.prisma.career.findMany({
+        select: defaultCareersSelect,
         // get an extra item at the end which we'll use as next cursor
         take: limit + 1,
         skip: offset * limit,
@@ -90,9 +94,9 @@ export const documentsRouter = createTRPCRouter({
       const { id, type } = input;
       const where = type === "slug" ? { slug: id } : { id };
 
-      const service = await ctx.prisma.documents.findUnique({
+      const service = await ctx.prisma.career.findUnique({
         where: where,
-        select: defaultDocumentssSelect,
+        select: defaultCareersSelect,
       });
       if (!service) {
         throw new TRPCError({
@@ -107,9 +111,13 @@ export const documentsRouter = createTRPCRouter({
     .input(
       z.object({
         id: z.string().uuid().optional(),
-        title: z.string().min(1).max(32),
-        imgUrl: z.string().optional(),
-        type: z.string(),
+        company: z.string(),
+        category: z.string(),
+        imgUrl: z.string(),
+        qualification: z.string(),
+        salary: z.number(),
+        place: z.string(),
+        noOfOpening: z.number(),
       })
     )
     .mutation(async ({ ctx, input }) => {
@@ -117,9 +125,9 @@ export const documentsRouter = createTRPCRouter({
         ...input,
       };
 
-      const news = await ctx.prisma.documents.create({
+      const news = await ctx.prisma.career.create({
         data: data,
-        select: defaultDocumentssSelect,
+        select: defaultCareersSelect,
       });
       return news;
     }),
@@ -128,9 +136,13 @@ export const documentsRouter = createTRPCRouter({
     .input(
       z.object({
         id: z.string(),
-        title: z.string().min(1).max(32),
-        imgUrl: z.string().optional(),
-        type: z.string(),
+        company: z.string(),
+        category: z.string(),
+        imgUrl: z.string(),
+        qualification: z.string(),
+        salary: z.number(),
+        place: z.string(),
+        noOfOpening: z.number(),
       })
     )
     .mutation(async ({ ctx, input }) => {
@@ -138,12 +150,12 @@ export const documentsRouter = createTRPCRouter({
         ...input,
       };
 
-      const service = await ctx.prisma.documents.update({
+      const service = await ctx.prisma.career.update({
         where: {
           id: input.id,
         },
         data: data,
-        select: defaultDocumentssSelect,
+        select: defaultCareersSelect,
       });
       return service;
     }),
@@ -155,7 +167,7 @@ export const documentsRouter = createTRPCRouter({
       })
     )
     .mutation(async ({ ctx, input }) => {
-      await ctx.prisma.documents.delete({
+      await ctx.prisma.career.delete({
         where: {
           id: input.id,
         },

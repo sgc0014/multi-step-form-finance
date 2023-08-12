@@ -88,3 +88,15 @@ model Documents {
   createdAt DateTime @default(now())
   updatedAt DateTime @updatedAt
 }
+model Career {
+  id            String   @id @default(cuid())
+  company       String
+  category      String?
+  imgUrl    String?
+  qualification String?
+  salary        Int?
+  place         String?
+  noOfOpening        Int?
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}

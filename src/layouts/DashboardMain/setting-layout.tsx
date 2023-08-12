@@ -20,6 +20,10 @@ const sidebarNavItems = [
     href: "/dashboard/certificates",
   },
   {
+    title: "Career",
+    href: "/dashboard/career",
+  },
+  {
     title: "Services",
     href: "/dashboard/services",
   },
