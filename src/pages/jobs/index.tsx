@@ -1,3 +1,5 @@
+/* eslint-disable @typescript-eslint/no-unsafe-member-access */
+/* eslint-disable @typescript-eslint/no-unsafe-assignment */
 import { type NextPage } from "next";
 import { signIn, signOut, useSession } from "next-auth/react";
 import Head from "next/head";
@@ -7,7 +9,26 @@ import News from "@/views/Jobs";
 import Main from "@/layouts/Main";
 
 const CodePage: NextPage = () => {
-  
+  const { data: newsData, error } = api.news.list.useQuery({
+    limit: 10,
+  });
+
+  let data: any = [];
+
+  if (newsData?.items !== undefined) {
+    data = newsData?.items?.map((item: any) => {
+      return {
+        id: item.id,
+        imgUrl: item.imgUrl,
+        company: item?.company,
+        category: item?.category,
+        qualification: item?.qualification,
+        salary: item?.salary,
+        place: item?.place,
+        noOfOpening: item?.salary,
+      };
+    });
+  }
   return (
     <>
       <Head>
@@ -23,4 +44,3 @@ const CodePage: NextPage = () => {
 };
 
 export default CodePage;
-

@@ -2,7 +2,8 @@ import { Card, CardContent, CardHeader } from "@/components/ui/card";
 import Link from "next/link";
 import React from "react";
 
-function NewsCard() {
+// eslint-disable-next-line @typescript-eslint/no-unused-vars
+function NewsCard({ item }: any) {
   return (
     <Link href={"/jobs/1"}>
       <Card className="shadow-[0px_8px_24px_rgba(149, 157, 165, 0.2)">
