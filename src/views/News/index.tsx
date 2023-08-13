@@ -6,10 +6,10 @@ import NewsCard from "./NewsCard";
 function index({ data }: any) {
   return (
     <div>
-      <h1 className="mb-4 mt-32 text-center text-[48px] font-bold text-black">
+      <h1 className="mb-4 pt-32 text-center text-[30px] font-bold text-black md:text-[48px]">
         News & Updates
       </h1>
-      <p className="mb-20 max-w-3xl  text-center text-base leading-8 text-grey">
+      <p className="mx-auto mb-20 mt-20 max-w-3xl  text-center text-base leading-8 text-grey">
         Stay informed and up-to-date with the latest news and updates from our
         company. We regularly share valuable insights, industry trends, and
         exciting developments that impact our clients and partners.

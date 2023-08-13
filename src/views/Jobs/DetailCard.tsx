@@ -23,7 +23,7 @@ function DetailCard() {
             Contact Us
           </Button>
         </div>
-        <div className="flex items-end justify-between">
+        <div className="flex flex-col justify-between md:flex-row md:items-end">
           <div className="max-w-sm">
             <div className="mb-4 grid grid-cols-2 gap-44">
               <p className="text-sm font-bold">Company</p>
@@ -51,7 +51,7 @@ function DetailCard() {
             </div>
           </div>
           <div>
-            <div className="mb-5 flex items-center gap-3 md:mb-0">
+            <div className=" mb-5 mt-5 flex items-center gap-3 md:mb-0 md:mt-0">
               <p className="text-xl">Share on</p>
 
               <img src={"/assets/images/landing/fb.svg"} />

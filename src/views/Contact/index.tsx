@@ -22,7 +22,10 @@ function Contact() {
             <div className="mt-8 hidden flex-col flex-wrap items-center  justify-between gap-8 md:flex md:flex-row md:gap-0">
               <div className="">
                 <div className="flex flex-col  items-center gap-4 md:gap-7">
-                  <img src={"/assets/images/landing/whatsapp.svg"} />
+                  <img
+                    className="h-[35px]"
+                    src={"/assets/images/landing/whatsapp.svg"}
+                  />
                   <p className="text-left  text-black md:text-center ">
                     +977 01-1234567
                   </p>
@@ -30,7 +33,10 @@ function Contact() {
               </div>
               <div className="">
                 <div className="flex   flex-col items-center gap-4 md:gap-7">
-                  <img src={"/assets/images/landing/mail.svg"} />
+                  <img
+                    className="h-[35px]"
+                    src={"/assets/images/landing/mail.svg"}
+                  />
                   <p className="text-left  text-black md:text-center ">
                     info@saannepal.com
                   </p>
@@ -38,7 +44,10 @@ function Contact() {
               </div>
               <div className="">
                 <div className="flex w-full flex-col   items-center gap-4 text-center md:gap-7">
-                  <img src={"/assets/images/landing/location.svg"} />
+                  <img
+                    className="h-[35px]"
+                    src={"/assets/images/landing/location.svg"}
+                  />
                   <p className="text-left  text-black md:text-center ">
                     Battisputali, Kathmandu, Nepal
                   </p>
@@ -51,24 +60,33 @@ function Contact() {
             <div className="mt-14 flex flex-col flex-wrap items-center  justify-between gap-8 md:hidden md:flex-row md:gap-0">
               <div className="">
                 <div className="flex flex-col  items-center gap-4 md:gap-7">
-                  <img src={"/assets/images/landing/whatsapp.svg"} />
-                  <p className="text-left  text-black md:text-center ">
+                  <img
+                    className="h-[76px]"
+                    src={"/assets/images/landing/whatsapp.svg"}
+                  />
+                  <p className="  text-left text-black md:text-center ">
                     +977 01-1234567
                   </p>
                 </div>
               </div>
               <div className="">
                 <div className="flex   flex-col items-center gap-4 md:gap-7">
-                  <img src={"/assets/images/landing/mail.svg"} />
-                  <p className="text-left  text-black md:text-center ">
+                  <img
+                    className="h-[76px]"
+                    src={"/assets/images/landing/mail.svg"}
+                  />
+                  <p className="  text-left text-black md:text-center ">
                     info@saannepal.com
                   </p>
                 </div>
               </div>
               <div className="">
                 <div className="flex w-full flex-col   items-center gap-4 text-center md:gap-7">
-                  <img src={"/assets/images/landing/location.svg"} />
-                  <p className="text-left  text-black md:text-center ">
+                  <img
+                    className="h-[76px]"
+                    src={"/assets/images/landing/location.svg"}
+                  />
+                  <p className="  text-left text-black md:text-center ">
                     Battisputali, Kathmandu, Nepal
                   </p>
                 </div>

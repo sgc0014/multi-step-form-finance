@@ -226,17 +226,27 @@ export default function Navbar({ home = false }) {
                         <AccordionContent>
                           <ul className="">
                             {aboutRoutes.map((el) => (
-                              <li
-                                className={` w-full text-sm font-medium text-black 
+                              <Link
+                                key={el.name}
+                                href={el?.href}
+                                className={`text-sm font-medium text-black
+                        ${
+                          active
+                            ? "decoration-accentPrimary  block rounded py-2 pl-3  pr-4   ease-in lg:bg-transparent lg:p-0"
+                            : "block border-b  py-2 pl-3  pr-4 lg:border-0 lg:p-0 lg:hover:bg-transparent"
+                        }`}
+                              >
+                                <li
+                                  className={` w-full text-sm font-medium text-black 
                             ${
                               active
                                 ? "decoration-accentPrimary  block rounded py-2 pl-3  pr-4  underline underline-offset-8 ease-in lg:bg-transparent lg:p-0"
                                 : "block border-b border-gray-100 py-2 pl-3  pr-4 lg:border-0 lg:p-0 lg:hover:bg-transparent"
                             }`}
-                                key={el.name}
-                              >
-                                {"-"} {el.name}
-                              </li>
+                                >
+                                  {"-"} {el.name}
+                                </li>
+                              </Link>
                             ))}
                           </ul>
                         </AccordionContent>

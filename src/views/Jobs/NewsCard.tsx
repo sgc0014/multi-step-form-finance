@@ -5,7 +5,7 @@ import React from "react";
 function NewsCard() {
   return (
     <Link href={"/jobs/1"}>
-      <Card>
+      <Card className="shadow-[0px_8px_24px_rgba(149, 157, 165, 0.2)">
         <CardContent className="p-0">
           <img
             className="max-h-[192px] w-full  object-cover md:max-h-max"
@@ -15,7 +15,7 @@ function NewsCard() {
         </CardContent>
 
         <CardHeader>
-          <p className="md:pb-3 text-left text-[12px] text-orange">
+          <p className="text-left text-[12px] text-orange md:pb-3">
             19th May 2023 - 20th May 2023
           </p>
           <h3 className="text-left text-[14px] font-medium text-grey ">
