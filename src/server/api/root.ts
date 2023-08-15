@@ -4,6 +4,7 @@ import { serviceRouter } from "./routers/services";
 import { newsRouter } from "./routers/news";
 import { documentsRouter } from "./routers/documents";
 import { careerRouter } from "./routers/career";
+import { enquiryRouter } from "./routers/enquiry";
 
 /**
  * This is the primary router for your server.
@@ -15,6 +16,7 @@ export const appRouter = createTRPCRouter({
   news: newsRouter,
   documents: documentsRouter,
   career: careerRouter,
+  enquiry: enquiryRouter,
 });
 
 // export type definition of API
