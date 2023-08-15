@@ -20,6 +20,8 @@ import {
 const defaultCareersSelect = Prisma.validator<Prisma.CareerSelect>()({
   id: true,
   company: true,
+  dateFrom: true,
+  dateTo: true,
   category: true,
   imgUrl: true,
   qualification: true,
@@ -113,6 +115,8 @@ export const careerRouter = createTRPCRouter({
         id: z.string().uuid().optional(),
         company: z.string(),
         category: z.string(),
+        dateFrom: z.date(),
+        dateTo: z.date(),
         imgUrl: z.string(),
         qualification: z.string(),
         salary: z.number(),
@@ -137,6 +141,8 @@ export const careerRouter = createTRPCRouter({
       z.object({
         id: z.string(),
         company: z.string(),
+        dateFrom: z.date(),
+        dateTo: z.date(),
         category: z.string(),
         imgUrl: z.string(),
         qualification: z.string(),

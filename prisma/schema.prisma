@@ -72,6 +72,16 @@ model Service {
   updatedAt DateTime @updatedAt
 }
 
+model Enquiry {
+  id        String   @id @default(cuid())
+  name      String
+  email     String
+  subject   String?
+  message   String?
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}
+
 model News {
   id        String   @id @default(cuid())
   title     String
@@ -88,15 +98,18 @@ model Documents {
   createdAt DateTime @default(now())
   updatedAt DateTime @updatedAt
 }
+
 model Career {
   id            String   @id @default(cuid())
+  dateFrom      DateTime
+  dateTo        DateTime
   company       String
   category      String?
-  imgUrl    String?
+  imgUrl        String?
   qualification String?
   salary        Int?
   place         String?
-  noOfOpening        Int?
-  createdAt DateTime @default(now())
-  updatedAt DateTime @updatedAt
+  noOfOpening   Int?
+  createdAt     DateTime @default(now())
+  updatedAt     DateTime @updatedAt
 }

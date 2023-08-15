@@ -11,12 +11,9 @@ function index({ data }: any) {
       </h1>
       <div className="xs container mt-6 flex  w-full flex-col-reverse  gap-16 align-middle md:flex-row">
         <div className="grid w-full gap-10 sm:grid-cols-2  sm:justify-between md:grid-cols-3">
-          {/* {data &&
-            data?.map((item: any) => <NewsCard key={item?.id} item={item} />)} */}
-          <NewsCard />
-          <NewsCard />
-          <NewsCard />
-          <NewsCard />
+          {data &&
+            data?.map((item: any) => <NewsCard key={item?.id} item={item} />)}
+         
         </div>
       </div>
     </div>

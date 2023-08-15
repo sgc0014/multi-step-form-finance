@@ -37,7 +37,7 @@ const CodePage: NextPage = () => {
         <link rel="icon" href="/favicon.ico" />
       </Head>
       <Main>
-        <News />
+        <News data={data} />
       </Main>
     </>
   );
