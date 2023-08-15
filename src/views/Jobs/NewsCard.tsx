@@ -19,10 +19,10 @@ function NewsCard({ item }: any) {
           <p className="text-left text-[12px] text-orange md:pb-3">
             19th May 2023 - 20th May 20231
           </p>
-          <h3 className="text-left text-[14px] font-medium text-grey ">
+          <h3 className="text-left text-[16px] font-medium text-grey ">
             Vacancy title name
           </h3>
-          <p className="pt-3 text-left text-[19px] font-bold text-black ">
+          <p className="pt-3 text-left text-[20px] font-bold text-black ">
             Company Name
           </p>
           <a href="#">

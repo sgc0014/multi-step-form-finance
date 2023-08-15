@@ -3,7 +3,7 @@ import { signIn, signOut, useSession } from "next-auth/react";
 import Head from "next/head";
 import Link from "next/link";
 import { api } from "@/utils/api";
-import News from "@/views/Jobs/DetailNews";
+import News from "@/views/Jobs/DetailCard";
 import Main from "@/layouts/Main";
 
 const CodePage: NextPage = () => {

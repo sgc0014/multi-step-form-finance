@@ -59,7 +59,7 @@ export const Stepper = ({
   last?: boolean;
 }) => {
   return (
-    <div className="relative">
+    <div className="relative ">
       <div className="flex items-center">
         <div className=" flex h-[60px] w-[60px] min-w-[60px] items-center justify-center rounded-full bg-lightBlue text-[22px] font-bold text-accent">
           {count}
@@ -72,7 +72,13 @@ export const Stepper = ({
         )}
       </div>
       <div className="mt-5 text-[19px] font-bold text-altBlack ">{title}</div>
-      <div className="mt-2 text-base font-medium leading-7">{content}</div>
+      <div
+        className={`mt-2 text-base font-medium leading-7 ${
+          !last ? "md:w-[85%]" : ""
+        } `}
+      >
+        {content}
+      </div>
     </div>
   );
 };
