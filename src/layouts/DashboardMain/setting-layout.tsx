@@ -24,25 +24,10 @@ const sidebarNavItems = [
     href: "/dashboard/career",
   },
   {
-    title: "Services",
-    href: "/dashboard/services",
+    title: "Enquiry",
+    href: "/dashboard/enquiry",
   },
-  {
-    title: "Account",
-    href: "/dashboard/settings/account",
-  },
-  {
-    title: "Appearance",
-    href: "/dashboard/settings/appearance",
-  },
-  {
-    title: "Notifications",
-    href: "/dashboard/settings/notifications",
-  },
-  {
-    title: "Display",
-    href: "/dashboard/settings/display",
-  },
+  
 ];
 
 interface MainLayoutProps {

@@ -61,7 +61,7 @@ function Enquiry() {
              */}
 
             <iframe
-              src="https://maps.google.com/maps?q=saan nepal&t=&z=10&ie=UTF8&iwloc=&output=embed"
+              src="https://maps.google.com/maps?q=saan nepal&t=&z=16&ie=UTF8&iwloc=&output=embed"
               height="601"
               className="hidden w-full md:block  "
               style={{
@@ -70,7 +70,7 @@ function Enquiry() {
               loading="lazy"
             ></iframe>
             <iframe
-              src="https://maps.google.com/maps?q=saan nepal&t=&z=10&ie=UTF8&iwloc=&output=embed"
+              src="https://maps.google.com/maps?q=saan nepal&t=&z=16&ie=UTF8&iwloc=&output=embed"
               className="min-h-[270px] w-full md:hidden "
               style={{
                 border: 0,

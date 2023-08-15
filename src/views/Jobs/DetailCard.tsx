@@ -19,9 +19,11 @@ function DetailCard() {
           <p className="pb-3 text-left text-sm text-orange">
             19th May 2023 - 20th May 2023
           </p>
-          <Button className="w-36" variant={"accentDefault"} size={"default"}>
-            Contact Us
-          </Button>
+          <Link href="/contact">
+            <Button className="w-36" variant={"accentDefault"} size={"default"}>
+              Contact Us
+            </Button>
+          </Link>
         </div>
         <div className="flex flex-col justify-between md:flex-row md:items-end">
           <div className="max-w-sm">

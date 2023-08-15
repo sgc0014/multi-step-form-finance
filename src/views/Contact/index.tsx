@@ -95,9 +95,9 @@ function Contact() {
           </div>
         </div>
       </div>
-      <div className="w-full">
+      <div className="mt-10 w-full">
         <iframe
-          src="https://maps.google.com/maps?q=saan nepal&t=&z=10&ie=UTF8&iwloc=&output=embed"
+          src="https://maps.google.com/maps?q=saan nepal&t=&z=16&ie=UTF8&iwloc=&output=embed"
           height="582"
           className="hidden w-full md:block  "
           style={{
@@ -106,7 +106,7 @@ function Contact() {
           loading="lazy"
         ></iframe>
         <iframe
-          src="https://maps.google.com/maps?q=saan nepal&t=&z=10&ie=UTF8&iwloc=&output=embed"
+          src="https://maps.google.com/maps?q=saan nepal&t=&z=16&ie=UTF8&iwloc=&output=embed"
           height="254"
           className="mt-10 w-full md:hidden  "
           style={{

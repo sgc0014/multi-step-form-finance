@@ -17,7 +17,7 @@ function NewsCard({ item }: any) {
 
         <CardHeader>
           <p className="text-left text-[12px] text-orange md:pb-3">
-            19th May 2023 - 20th May 2023
+            19th May 2023 - 20th May 20231
           </p>
           <h3 className="text-left text-[14px] font-medium text-grey ">
             Vacancy title name
