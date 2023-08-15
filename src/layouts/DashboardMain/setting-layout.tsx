@@ -4,6 +4,7 @@ import { Metadata } from "next";
 import { Separator } from "@/components/ui/separator";
 import { SidebarNav } from "@/layouts/DashboardMain/components/sidebar-nav";
 import { Card } from "@/components/ui/card";
+import Link from "next/link";
 
 export const metadata: Metadata = {
   title: "Forms",
@@ -27,7 +28,6 @@ const sidebarNavItems = [
     title: "Enquiry",
     href: "/dashboard/enquiry",
   },
-  
 ];
 
 interface MainLayoutProps {
@@ -39,7 +39,9 @@ function MainLayout({ children }: MainLayoutProps) {
     <>
       <div className="block space-y-6 p-10 pb-16">
         <div className="space-y-0.5">
-          <h2 className="text-2xl font-bold tracking-tight">Saan Nepal</h2>
+          <Link href="/">
+            <h2 className="text-2xl font-bold tracking-tight">Saan Nepal</h2>
+          </Link>
         </div>
         <Separator className="my-6" />
         <div className="flex flex-col space-y-8 lg:flex-row lg:space-x-12 lg:space-y-0">

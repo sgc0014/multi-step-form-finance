@@ -3,7 +3,7 @@ import StyledHeader from "@/components/StyledHeader";
 function Enquiry() {
   return (
     <div className="my-24 md:my-32">
-      <div className="xs   md:text-center">
+      <div className="xs container  md:text-center">
         <div className="flex flex-col items-center md:flex-row">
           <div className="container md:w-1/2">
             <StyledHeader className="md:leading-[5px]" title="Contact us" />
@@ -56,27 +56,28 @@ function Enquiry() {
               </div>
             </div>
           </div>
-          <div className="mt-8 w-full md:mt-0 md:w-1/2">
+          <div className="relative mt-8 min-h-[270px]  w-full md:mt-0 md:h-[601px] md:w-1/2 ">
             {/* <EnquiryForm />
              */}
-
-            <iframe
-              src="https://maps.google.com/maps?q=saan nepal&t=&z=16&ie=UTF8&iwloc=&output=embed"
-              height="601"
-              className="hidden w-full md:block  "
-              style={{
-                border: 0,
-              }}
-              loading="lazy"
-            ></iframe>
-            <iframe
-              src="https://maps.google.com/maps?q=saan nepal&t=&z=16&ie=UTF8&iwloc=&output=embed"
-              className="min-h-[270px] w-full md:hidden "
-              style={{
-                border: 0,
-              }}
-              loading="lazy"
-            ></iframe>
+            <div className="md:absolute md:bottom-0 md:left-0 md:right-[-44%] md:top-0">
+              <iframe
+                src="https://maps.google.com/maps?q=saan nepal&t=&z=16&ie=UTF8&iwloc=&output=embed"
+                height="601"
+                className="hidden w-full md:block  "
+                style={{
+                  border: 0,
+                }}
+                loading="lazy"
+              ></iframe>
+              <iframe
+                src="https://maps.google.com/maps?q=saan nepal&t=&z=16&ie=UTF8&iwloc=&output=embed"
+                className="min-h-[270px] w-full md:hidden "
+                style={{
+                  border: 0,
+                }}
+                loading="lazy"
+              ></iframe>
+            </div>
           </div>
         </div>
       </div>
