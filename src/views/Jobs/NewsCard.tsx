@@ -12,7 +12,7 @@ import React from "react";
 function NewsCard({ item }: any) {
   return (
     <Link href={`/jobs/${item?.id}`}>
-      <Card className="shadow-[0px_8px_24px_rgba(149, 157, 165, 0.2)">
+      <Card className="shadow-[0px_8px_24px_rgba(149,157,165,0.2)]">
         <CardContent className="p-0">
           <img
             className="max-h-[192px] w-full  object-cover md:max-h-max"
