@@ -37,6 +37,16 @@ import {
   SelectValue,
 } from "@/components/ui/select";
 import { Textarea } from "@/components/ui/textarea";
+import {
+  Popover,
+  PopoverContent,
+  PopoverTrigger,
+} from "@/components/ui/popover";
+import { CalendarIcon } from "lucide-react";
+import { cn } from "@/lib/utils";
+import { addDays, format } from "date-fns";
+import { DateRange } from "react-day-picker";
+import { Calendar } from "@/components/calendar";
 
 export default function TaskPage() {
   const router = useRouter();
@@ -54,10 +64,14 @@ export default function TaskPage() {
 
   const [featuredImage, setFeaturedImage] = useState<IFile | null>(null);
   const [imageUploading, setImageUploading] = useState<boolean>(false);
+  const [date, setDate] = useState<DateRange | undefined>({
+    from: new Date(),
+    to: addDays(new Date(), 1),
+  });
 
   const { mutate, error } = api.career.create.useMutation({
     onSuccess: () => {
-      router.reload();
+      // router.reload();
     },
     onError: () => {
       console.error("Error", error);
@@ -74,6 +88,8 @@ export default function TaskPage() {
       salary: Number(values?.salary) ?? "",
       place: values?.place ?? "",
       noOfOpening: Number(values?.noOfOpening) ?? "",
+      dateFrom: (date?.from ? format(date.from, "yyyy-LL-dd") : "") ?? "",
+      dateTo: (date?.to ? format(date.to, "yyyy-LL-dd") : "") ?? "",
     });
   };
 
@@ -121,6 +137,42 @@ export default function TaskPage() {
                 </FormItem>
               )}
             />
+            <Popover>
+              <PopoverTrigger asChild>
+                <Button
+                  id="date"
+                  variant={"outline"}
+                  className={cn(
+                    "w-full justify-start bg-none text-left font-normal",
+                    !date && "text-muted-foreground"
+                  )}
+                >
+                  <CalendarIcon className="mr-2 h-4 w-4" />
+                  {date?.from ? (
+                    date.to ? (
+                      <>
+                        {format(date.from, "LLL dd, y")} -{" "}
+                        {format(date.to, "LLL dd, y")}
+                      </>
+                    ) : (
+                      format(date.from, "LLL dd, y")
+                    )
+                  ) : (
+                    <span>Pick a date</span>
+                  )}
+                </Button>
+              </PopoverTrigger>
+              <PopoverContent className="w-auto p-0" align="start">
+                <Calendar
+                  initialFocus
+                  mode="range"
+                  defaultMonth={date?.from}
+                  selected={date}
+                  onSelect={setDate}
+                  numberOfMonths={2}
+                />
+              </PopoverContent>
+            </Popover>
 
             <FormField
               control={form.control}

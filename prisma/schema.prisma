@@ -101,8 +101,8 @@ model Documents {
 
 model Career {
   id            String   @id @default(cuid())
-  dateFrom      DateTime
-  dateTo        DateTime
+  dateFrom      String
+  dateTo        String
   company       String
   category      String?
   imgUrl        String?
