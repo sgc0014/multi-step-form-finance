@@ -26,7 +26,7 @@ const defaultNewsSelect = Prisma.validator<Prisma.NewsSelect>()({
 });
 
 export const newsRouter = createTRPCRouter({
-  list: publicProcedure
+  list: protectedProcedure
     .input(
       z.object({
         limit: z.number().min(1).max(100).nullish(),
@@ -78,7 +78,7 @@ export const newsRouter = createTRPCRouter({
       };
     }),
 
-  findbyId: publicProcedure
+  findbyId: protectedProcedure
     .input(
       z.object({
         id: z.string(),
@@ -102,7 +102,7 @@ export const newsRouter = createTRPCRouter({
       return service;
     }),
 
-  create: publicProcedure
+  create: protectedProcedure
     .input(
       z.object({
         id: z.string().uuid().optional(),
@@ -122,7 +122,7 @@ export const newsRouter = createTRPCRouter({
       return news;
     }),
 
-  update: publicProcedure
+  update: protectedProcedure
     .input(
       z.object({
         id: z.string(),
@@ -145,7 +145,7 @@ export const newsRouter = createTRPCRouter({
       return service;
     }),
 
-  delete: publicProcedure
+  delete: protectedProcedure
     .input(
       z.object({
         id: z.string(),

@@ -46,10 +46,11 @@ export const authOptions: NextAuthOptions = {
         if (!credentials?.username || !credentials?.password) {
           return null;
         }
-
+        console.log("login start", credentials);
         const user = await prisma.user.findFirst({
           where: { email: credentials?.username },
         });
+        console.log("user start", user);
 
         if (!user) {
           return null;

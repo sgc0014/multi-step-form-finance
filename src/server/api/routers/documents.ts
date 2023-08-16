@@ -8,7 +8,6 @@ import { z } from "zod";
 
 import {
   createTRPCRouter,
-  publicProcedure,
   protectedProcedure,
 } from "@/server/api/trpc";
 
@@ -27,7 +26,7 @@ const defaultDocumentssSelect = Prisma.validator<Prisma.DocumentsSelect>()({
 });
 
 export const documentsRouter = createTRPCRouter({
-  list: publicProcedure
+  list: protectedProcedure
     .input(
       z.object({
         limit: z.number().min(1).max(100).nullish(),
@@ -79,7 +78,7 @@ export const documentsRouter = createTRPCRouter({
       };
     }),
 
-  findbyId: publicProcedure
+  findbyId: protectedProcedure
     .input(
       z.object({
         id: z.string(),
@@ -103,7 +102,7 @@ export const documentsRouter = createTRPCRouter({
       return service;
     }),
 
-  create: publicProcedure
+  create: protectedProcedure
     .input(
       z.object({
         id: z.string().uuid().optional(),
@@ -124,7 +123,7 @@ export const documentsRouter = createTRPCRouter({
       return news;
     }),
 
-  update: publicProcedure
+  update: protectedProcedure
     .input(
       z.object({
         id: z.string(),
@@ -148,7 +147,7 @@ export const documentsRouter = createTRPCRouter({
       return service;
     }),
 
-  delete: publicProcedure
+  delete: protectedProcedure
     .input(
       z.object({
         id: z.string(),

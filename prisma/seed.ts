@@ -5,14 +5,14 @@ async function main() {
   const hashedPassword = await hash("admin@123");
 
   await prisma.user.upsert({
-    where: { email: "admin@dmrnepal.com" },
+    where: { email: "admin@saannepal.com" },
     create: {
       name: "Admin",
-      username: "admin@dmrnepal.com",
-      email: "admin@dmrnepal.com",
+      username: "admin@saannepal.com",
+      email: "admin@saannepal.com",
       password: hashedPassword,
       emailVerified: new Date(),
-      role: 'admin',
+      role: "admin",
     },
     update: {},
   });

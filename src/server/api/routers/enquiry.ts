@@ -28,7 +28,7 @@ const defaultEnquirySelect = Prisma.validator<Prisma.EnquirySelect>()({
 });
 
 export const enquiryRouter = createTRPCRouter({
-  list: publicProcedure
+  list: protectedProcedure
     .input(
       z.object({
         limit: z.number().min(1).max(100).nullish(),
@@ -80,7 +80,7 @@ export const enquiryRouter = createTRPCRouter({
       };
     }),
 
-  findbyId: publicProcedure
+  findbyId: protectedProcedure
     .input(
       z.object({
         id: z.string(),

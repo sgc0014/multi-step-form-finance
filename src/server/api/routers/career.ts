@@ -8,7 +8,6 @@ import { z } from "zod";
 
 import {
   createTRPCRouter,
-  publicProcedure,
   protectedProcedure,
 } from "@/server/api/trpc";
 
@@ -34,7 +33,7 @@ const defaultCareersSelect = Prisma.validator<Prisma.CareerSelect>()({
 });
 
 export const careerRouter = createTRPCRouter({
-  list: publicProcedure
+  list: protectedProcedure
     .input(
       z.object({
         limit: z.number().min(1).max(100).nullish(),
@@ -86,7 +85,7 @@ export const careerRouter = createTRPCRouter({
       };
     }),
 
-  findbyId: publicProcedure
+  findbyId: protectedProcedure
     .input(
       z.object({
         id: z.string(),
@@ -110,7 +109,7 @@ export const careerRouter = createTRPCRouter({
       return service;
     }),
 
-  create: publicProcedure
+  create: protectedProcedure
     .input(
       z.object({
         company: z.string(),
@@ -137,7 +136,7 @@ export const careerRouter = createTRPCRouter({
       return news;
     }),
 
-  update: publicProcedure
+  update: protectedProcedure
     .input(
       z.object({
         id: z.string(),
@@ -168,7 +167,7 @@ export const careerRouter = createTRPCRouter({
       return service;
     }),
 
-  delete: publicProcedure
+  delete: protectedProcedure
     .input(
       z.object({
         id: z.string(),
