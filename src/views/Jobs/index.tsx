@@ -13,10 +13,7 @@ function index({ data }: any) {
         <div className="grid w-full gap-10 sm:grid-cols-2  sm:justify-between md:grid-cols-3">
           {data &&
             data?.map((item: any) => <NewsCard key={item?.id} item={item} />)}
-          <NewsCard />
-          <NewsCard />
-          <NewsCard />
-          <NewsCard />
+         
         </div>
       </div>
     </div>

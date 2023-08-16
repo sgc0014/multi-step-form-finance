@@ -54,6 +54,7 @@ export default function TaskPage() {
   const form = useForm<any>({
     defaultValues: {
       company: "",
+      title: "",
       category: "",
       qualification: "",
       salary: "",
@@ -71,7 +72,7 @@ export default function TaskPage() {
 
   const { mutate, error } = api.career.create.useMutation({
     onSuccess: () => {
-      // router.reload();
+      router.reload();
     },
     onError: () => {
       console.error("Error", error);
@@ -83,6 +84,7 @@ export default function TaskPage() {
     mutate({
       imgUrl: featuredImage?.preview ?? "",
       company: values?.company ?? "",
+      title: values?.title ?? "",
       category: values?.category ?? "",
       qualification: values?.qualification ?? "",
       salary: Number(values?.salary) ?? "",
@@ -123,6 +125,18 @@ export default function TaskPage() {
               myFiles={featuredImage}
               setMyFiles={setFeaturedImage}
               getLoadingState={(value) => setImageUploading(value)}
+            />
+            <FormField
+              control={form.control}
+              name="title"
+              render={({ field }) => (
+                <FormItem>
+                  <FormLabel>Title</FormLabel>
+                  <FormControl>
+                    <Input placeholder="Title" {...field} />
+                  </FormControl>
+                </FormItem>
+              )}
             />
 
             <FormField

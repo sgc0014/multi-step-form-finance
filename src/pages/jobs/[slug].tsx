@@ -5,8 +5,15 @@ import Link from "next/link";
 import { api } from "@/utils/api";
 import News from "@/views/Jobs/DetailCard";
 import Main from "@/layouts/Main";
+import { useRouter } from "next/router";
 
 const CodePage: NextPage = () => {
+  const router = useRouter();
+
+  const { data, isLoading, error } = api.career.findbyId.useQuery({
+    id: router.query.slug as string,
+  });
+
   return (
     <>
       <Head>
@@ -15,7 +22,7 @@ const CodePage: NextPage = () => {
         <link rel="icon" href="/favicon.ico" />
       </Head>
       <Main>
-        <News />
+        <News data={data} />
       </Main>
     </>
   );

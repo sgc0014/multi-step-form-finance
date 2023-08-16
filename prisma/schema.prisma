@@ -104,6 +104,7 @@ model Career {
   dateFrom      String
   dateTo        String
   company       String
+  title         String
   category      String?
   imgUrl        String?
   qualification String?

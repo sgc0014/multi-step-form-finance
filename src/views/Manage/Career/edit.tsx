@@ -47,6 +47,7 @@ export default function TaskPage({ careerData }: any) {
   const form = useForm<any>({
     defaultValues: {
       company: careerData?.company ?? "",
+      title: careerData?.title ?? "",
       category: careerData?.category ?? "",
       qualification: careerData?.qualification ?? "",
       salary: careerData?.salary ?? "",
@@ -87,6 +88,7 @@ export default function TaskPage({ careerData }: any) {
       id: careerData?.id,
       imgUrl: featuredImage?.preview ?? "",
       company: values?.company ?? "",
+      title: values?.title ?? "",
       category: values?.category ?? "",
       dateFrom: (date?.from ? format(date.from, "yyyy-LL-dd") : "") ?? "",
       dateTo: (date?.to ? format(date.to, "yyyy-LL-dd") : "") ?? "",
@@ -129,6 +131,18 @@ export default function TaskPage({ careerData }: any) {
               getLoadingState={(value) => setImageUploading(value)}
             />
 
+            <FormField
+              control={form.control}
+              name="title"
+              render={({ field }) => (
+                <FormItem>
+                  <FormLabel>Title</FormLabel>
+                  <FormControl>
+                    <Input placeholder="Title" {...field} />
+                  </FormControl>
+                </FormItem>
+              )}
+            />
             <FormField
               control={form.control}
               name="company"

@@ -9,7 +9,7 @@ import News from "@/views/Jobs";
 import Main from "@/layouts/Main";
 
 const CodePage: NextPage = () => {
-  const { data: newsData, error } = api.news.list.useQuery({
+  const { data: newsData, error } = api.career.list.useQuery({
     limit: 10,
   });
 
@@ -25,6 +25,8 @@ const CodePage: NextPage = () => {
         qualification: item?.qualification,
         salary: item?.salary,
         place: item?.place,
+        dateFrom: item?.dateFrom,
+        dateTo: item?.dateTo,
         noOfOpening: item?.salary,
       };
     });

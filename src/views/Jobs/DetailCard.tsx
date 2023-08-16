@@ -1,17 +1,23 @@
+/* eslint-disable @typescript-eslint/no-unsafe-assignment */
+/* eslint-disable @next/next/no-img-element */
+/* eslint-disable @typescript-eslint/no-unsafe-argument */
+/* eslint-disable @typescript-eslint/restrict-template-expressions */
+/* eslint-disable @typescript-eslint/no-unsafe-member-access */
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader } from "@/components/ui/card";
+import { format } from "date-fns";
 import Link from "next/link";
 import React from "react";
 
-function DetailCard() {
+function DetailCard({ data }: any) {
   return (
     <div>
-      <div className="xs container p-20 flex  w-full flex-col-reverse  gap-16 align-middle md:flex-row">
+      <div className="xs container flex w-full  flex-col-reverse gap-16  p-20 align-middle md:flex-row">
         <Card className="w-full">
           <CardContent className="w-full p-0 ">
             <img
               className="h-[505px] w-full object-cover"
-              src={"/assets/images/job.png"}
+              src={data?.imgUrl ?? "/assets/images/job.png"}
               alt={"job"}
             />
           </CardContent>
@@ -19,7 +25,10 @@ function DetailCard() {
           <CardHeader>
             <div className="flex items-center justify-between">
               <p className="pb-3 text-left text-sm text-orange">
-                19th May 2023 - 20th May 2023
+                {data?.dateFrom &&
+                  `${format(new Date(data?.dateFrom), "dd LLL yyyy")}` +
+                    "-" +
+                    `${format(new Date(data?.dateTo), "dd LLL yyyy")}`}
               </p>
               <Link href="/contact">
                 <Button
@@ -35,27 +44,27 @@ function DetailCard() {
               <div className="max-w-sm">
                 <div className="mb-4 grid grid-cols-2 gap-44">
                   <p className="text-sm font-bold">Company</p>
-                  <p className="text-sm font-bold">N/A</p>
+                  <p className="text-sm font-bold">{data?.company}</p>
                 </div>
                 <div className="mb-4 grid grid-cols-2 gap-44">
                   <p className="text-sm font-bold">Category</p>
-                  <p className="text-sm font-bold">N/A</p>
+                  <p className="text-sm font-bold">{data?.category}</p>
                 </div>
                 <div className="mb-4 grid grid-cols-2 gap-44">
                   <p className="text-sm font-bold">Min. Qualification</p>
-                  <p className="text-sm font-bold">N/A</p>
+                  <p className="text-sm font-bold">{data?.qualification}</p>
                 </div>
                 <div className="mb-4 grid grid-cols-2 gap-44">
                   <p className="text-sm font-bold">Salary</p>
-                  <p className="text-sm font-bold">N/A</p>
+                  <p className="text-sm font-bold">Rs. {data?.salary}</p>
                 </div>
                 <div className="mb-4 grid grid-cols-2 gap-44">
                   <p className="text-sm font-bold">Place</p>
-                  <p className="text-sm font-bold">N/A</p>
+                  <p className="text-sm font-bold">{data?.place}</p>
                 </div>
                 <div className="mb-4 grid grid-cols-2 gap-44">
                   <p className="text-sm font-bold">Required Number</p>
-                  <p className="text-sm font-bold">N/A</p>
+                  <p className="text-sm font-bold">{data?.noOfOpening}</p>
                 </div>
               </div>
               <div>
