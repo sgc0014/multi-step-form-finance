@@ -21,6 +21,7 @@ const CodePage: NextPage = () => {
         id: item.id,
         imgUrl: item.imgUrl,
         company: item?.company,
+        title: item?.title,
         category: item?.category,
         qualification: item?.qualification,
         salary: item?.salary,

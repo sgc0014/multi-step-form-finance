@@ -5,14 +5,14 @@ function Enquiry() {
     <div className="my-24 md:my-32">
       <div className="xs container  md:text-center">
         <div className="flex flex-col items-center md:flex-row">
-          <div className="container md:w-1/2">
+          <div className=" md:w-1/2">
             <StyledHeader className="md:leading-[5px]" title="Contact us" />
             <StyledHeader
               className="text-left font-normal"
               main
               title="Lorem ipsum dolor sit amet consectetur."
             />
-            <div className="xs flex w-full flex-col justify-between  text-left md:container md:h-[500px]  md:flex-row">
+            <div className="xs flex w-full flex-col justify-between  text-left  md:h-[500px]  md:flex-row">
               <div className=" text-left">
                 <p className=" mb-4 text-left text-sm font-normal text-grey">
                   We are delighted to engage in a comprehensive discussion about
@@ -20,7 +20,7 @@ function Enquiry() {
                   additional information, please feel free to contact us at your
                   convenience.
                 </p>
-                <div className="pt-5 md:pl-11 md:pt-12">
+                <div className="pt-5  md:pt-12">
                   <div className="flex  items-center gap-8 md:gap-4 md:gap-7">
                     <img
                       className="h-11 w-11"
@@ -31,7 +31,7 @@ function Enquiry() {
                     </p>
                   </div>
                 </div>
-                <div className="pt-5 md:pl-11 md:pt-12">
+                <div className="pt-5  md:pt-12">
                   <div className="flex  items-center gap-8 md:gap-4 md:gap-7">
                     <img
                       className="h-11 w-11"
@@ -42,7 +42,7 @@ function Enquiry() {
                     </p>
                   </div>
                 </div>
-                <div className="pt-5 md:pl-11 md:pt-12">
+                <div className="pt-5  md:pt-12">
                   <div className="flex  items-center gap-8 md:gap-4 md:gap-7">
                     <img
                       className="h-11 w-11"

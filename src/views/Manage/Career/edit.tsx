@@ -90,8 +90,9 @@ export default function TaskPage({ careerData }: any) {
       company: values?.company ?? "",
       title: values?.title ?? "",
       category: values?.category ?? "",
-      dateFrom: (date?.from ? format(date.from, "yyyy-LL-dd") : "") ?? "",
-      dateTo: (date?.to ? format(date.to, "yyyy-LL-dd") : "") ?? "",
+      dateFrom:
+        (date?.from ? format(new Date(date.from), "yyyy-LL-dd") : "") ?? "",
+      dateTo: (date?.to ? format(new Date(date.to), "yyyy-LL-dd") : "") ?? "",
       qualification: values?.qualification ?? "",
       salary: Number(values?.salary) ?? "",
       place: values?.place ?? "",
@@ -169,11 +170,11 @@ export default function TaskPage({ careerData }: any) {
                   {date?.from ? (
                     date.to ? (
                       <>
-                        {format(date.from, "LLL dd, y")} -{" "}
-                        {format(date.to, "LLL dd, y")}
+                        {format(new Date(date.from), "LLL dd, y")} -{" "}
+                        {format(new Date(date.to), "LLL dd, y")}
                       </>
                     ) : (
-                      format(date.from, "LLL dd, y")
+                      format(new Date(date.from), "LLL dd, y")
                     )
                   ) : (
                     <span>Pick a date</span>
